@@ -1,0 +1,42 @@
+{
+ "conta_instagram": "17841467573455305",
+ "posts": [
+  {
+   "date": "2026-12-04",
+   "slot": 10,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/d1_10h.mp4",
+   "caption": "Seu site perde cliente nos 3 primeiros segundos ⏱️\n\n3 sinais de que ele está espantando quem chega. Qual deles acontece no seu? Comenta aí!\n\n#criacaodesites #donodenegocio"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 12,
+   "type": "carousel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_1.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_2.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_3.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_4.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_5.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_6.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_7.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/c1_8.jpg"
+   ],
+   "caption": "7 sinais de que seu site está espantando cliente 👀\n\nConta aqui: quantos o seu tem? Salva pra conferir depois.\n\n#criacaodesites #donodenegocio"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 14,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/d1_14h.mp4",
+   "caption": "Do código ao site pronto 👨‍💻\n\nIsso aqui vira o site da sua empresa. Sem template, feito sob medida. Quer o seu? Chama no direct!\n\n#softwarehouse #sitesprofissionais"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": 19,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/d1_19h_ep1.mp4",
+   "caption": "Codando o Futuro | Ep. 1: A Escolha 🎬\n\nEle escolheu programação porque parecia o mais fácil… mal sabia ele. Amanhã, 19h, tem o Ep. 2!\n\n#codandoofuturo #softwarehouse"
+  }
+ ]
+}
