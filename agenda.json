@@ -37,6 +37,220 @@
    "type": "video",
    "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@fb60a100692ad3585c47241ce2436ff3c5ced37c/semana1/d1_19h_ep1.mp4",
    "caption": "Codando o Futuro | Ep. 1: A Escolha 🎬\n\nEle escolheu programação porque parecia o mais fácil… mal sabia ele. Amanhã, 19h, tem o Ep. 2!\n\n#codandoofuturo #softwarehouse"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 10,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d2_10h.mp4",
+   "caption": "Site é caro? Faz a conta de quantos clientes você perde por não aparecer. 👀\n\nComenta aqui: sua empresa já tem site?\n\n#criacaodesites #empreendedorismo"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 12,
+   "type": "carousel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c2_1.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c2_2.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c2_3.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c2_4.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c2_5.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c2_6.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c2_7.jpg"
+   ],
+   "caption": "Instagram não é site. E tudo bem: o ideal é ter os dois 💡\n\nConcorda? Comenta aí.\n\n#empreendedorismo #criacaodesites"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 14,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d2_14h.mp4",
+   "caption": "Barbearia premium, site premium. ✂️\n\nCase FK Barbershop, feito pela CoddersMFM. Quer um assim pro seu negócio? Chama no direct.\n\n#sitesprofissionais #barbearia"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": 19,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d2_19h_ep2.mp4",
+   "caption": "Codando o Futuro | Ep. 2: O Clique 🎬\n\nO dia em que o Léo descobriu que código podia virar profissão… e uma mensagem mudou tudo. Amanhã, 19h, tem o Ep. 3!\n\n#codandoofuturo #softwarehouse"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 10,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d3_10h.mp4",
+   "caption": "Antes x depois: o mesmo negócio, outro nível. Qual você escolheria, 1 ou 2? 👇\n\n(Exemplo ilustrativo criado pela CoddersMFM.)\n\n#webdesign #criacaodesites"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 12,
+   "type": "carousel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c3_1.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c3_2.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c3_3.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c3_4.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c3_5.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c3_6.jpg"
+   ],
+   "caption": "O que todo site de empresa precisa ter ✅\n\nSalva pra conferir no seu.\n\n#sitesprofissionais #donodenegocio"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 14,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d3_14h.mp4",
+   "caption": "O que o cliente pede x o que ele precisa 😅\n\nMarca aquele amigo que pediu \"só um sitezinho\".\n\n#softwarehouse #donodenegocio"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": 19,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d3_19h_ep3.mp4",
+   "caption": "Codando o Futuro | Ep. 3: O Sócio Empolgado 🎬\n\nTodo sonho precisa de alguém que diga \"bora!\". Foi assim que nasceu a CoddersMFM. Amanhã, 19h, tem o Ep. 4!\n\n#codandoofuturo #softwarehouse"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 10,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d4_10h.mp4",
+   "caption": "Pega seu celular e faz o teste agora 📱 Passou nos 3? Conta aqui.\n\n#sitesprofissionais #marketingdigital"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 12,
+   "type": "carousel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c4_1.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c4_2.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c4_3.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c4_4.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c4_5.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c4_6.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c4_7.jpg"
+   ],
+   "caption": "Quanto custa um site? A resposta honesta: depende desses fatores 👇\n\nFicou com dúvida? Chama no direct.\n\n#criacaodesites #empreendedorismo"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 14,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d4_14h.mp4",
+   "caption": "Situação: o cliente pediu o site pra ontem. Spoiler: a gente entrega 🚀\n\n#softwarehouse #criacaodesites"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 19,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d4_19h_ep4.mp4",
+   "caption": "Codando o Futuro | Ep. 4: O Primeiro Cliente 🎬\n\nNoites viradas, muito café e o primeiro site no ar. Amanhã, 19h, tem o Ep. 5!\n\n#codandoofuturo #softwarehouse"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 10,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d5_10h.mp4",
+   "caption": "\"Meu sobrinho faz\" 😅 O barato que sai caro.\n\nJá passou por isso? Conta aqui.\n\n#criacaodesites #donodenegocio"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 12,
+   "type": "carousel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c5_1.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c5_2.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c5_3.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c5_4.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c5_5.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c5_6.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c5_7.jpg"
+   ],
+   "caption": "Como nasce um site na CoddersMFM 🛠️ Do briefing ao ar, sem enrolação.\n\n#softwarehouse #webdesign"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 14,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d5_14h.mp4",
+   "caption": "Case Equipe The Mavericks 🏡 Um loteamento de alto padrão merecia um site à altura.\n\n#sitesprofissionais #mercadoimobiliario"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 19,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d5_19h_ep5.mp4",
+   "caption": "Codando o Futuro | Ep. 5: O Perrengue 🎬\n\nBug no lançamento e o famoso \"só muda uma coisinha\". Quem nunca? Amanhã, 19h, tem o Ep. 6!\n\n#codandoofuturo #softwarehouse"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 10,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d6_10h.mp4",
+   "caption": "Linktree x site próprio: qual passa mais confiança pro seu cliente? Responde aí 👇\n\n#donodenegocio #marketingdigital"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 12,
+   "type": "carousel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c6_1.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c6_2.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c6_3.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c6_4.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c6_5.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c6_6.jpg"
+   ],
+   "caption": "Antes x depois: o mesmo negócio, outro nível 🚀 Seu site está no antes ou no depois?\n\n(Exemplo ilustrativo.)\n\n#webdesign #criacaodesites"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 14,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d6_14h.mp4",
+   "caption": "Case Açaí da Nove 🍇 Site com a cara da marca e gostoso de usar no celular.\n\n#criacaodesites #sitesprofissionais"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 19,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d6_19h_ep6.mp4",
+   "caption": "Codando o Futuro | Ep. 6: O Terceiro Dev 🎬\n\nTava chegando cliente demais… hora de chamar reforço. Amanhã, 19h, o episódio final!\n\n#codandoofuturo #softwarehouse"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 10,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d7_10h.mp4",
+   "caption": "Site lento é cliente indo embora 💸 O seu abre rápido? Testa e conta aqui.\n\n#sitesprofissionais #marketingdigital"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 12,
+   "type": "carousel",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c7_1.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c7_2.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c7_3.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c7_4.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c7_5.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c7_6.jpg",
+    "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/c7_7.jpg"
+   ],
+   "caption": "5 perguntas antes de contratar quem faz seu site 📝 Salva antes de fechar.\n\n#donodenegocio #softwarehouse"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 14,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d7_14h.mp4",
+   "caption": "Júnior x Sênior: o botão de WhatsApp 😂 Detalhe pequeno, diferença enorme nos contatos.\n\n#softwarehouse #webdesign"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 19,
+   "type": "video",
+   "url": "https://cdn.jsdelivr.net/gh/farias000/portifoliofarias@5fabd7a996932785ea2eb01984d342e60ec30cb0/semana1/d7_19h_ep7.mp4",
+   "caption": "Codando o Futuro | Ep. 7: A Software House 🎬\n\nTrês caminhos, um objetivo. Todo grande sistema começou com uma linha de código. Qual vai ser a sua?\n\n#codandoofuturo #softwarehouse"
   }
  ]
 }
