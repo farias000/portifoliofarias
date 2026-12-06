@@ -1,0 +1,32 @@
+// Lista dos projetos do portfólio. Para incluir um novo, adicione um item aqui
+// e coloque as capturas em assets/shots/<slug>-d.webp e <slug>-m.webp.
+window.PROJETOS = [
+  { slug: 'village-burguer', nome: 'Village Artesanal Burguer', seg: 'Gastronomia', local: 'Cerqueira César, SP',
+    feito: 'Refeito do zero: cardápio com 63 itens, sacola e pedido pronto no WhatsApp, horário de funcionamento ao vivo.' },
+  { slug: 'theodoro-pratas', nome: 'Theodoro Pratas', seg: 'Varejo', local: 'São Paulo, SP',
+    feito: 'Refeito do zero: vitrine com filtros, sacola, cálculo de entrega e fechamento pelo WhatsApp.' },
+  { slug: 'santa-barbara-resort', nome: 'Santa Bárbara Resort Residence', seg: 'Imobiliário', local: 'Águas de Santa Bárbara, SP', ar: 'https://equipethemavericks.com',
+    feito: 'Refeito do zero: um modelo para cinco corretores, cada um com página própria e a equipe reunida.' },
+  { slug: 'lumera-evolux', nome: 'Lumera Evolux', seg: 'Tecnologia', local: 'São Paulo, SP',
+    feito: 'Refeito do zero: identidade nova, serviços, equipe e briefing direto no WhatsApp.' },
+  { slug: 'matilha-tattoo', nome: 'Matilha Tattoo', seg: 'Beleza e estética', local: 'Vila Olímpia, SP', ar: 'https://mattila.coddersmfm.com.br',
+    feito: 'Repaginado: imagens mais leves, compartilhamento e busca configurados.' },
+  { slug: 'forma3d-studio', nome: 'Forma 3D Studio', seg: 'Varejo', local: 'Telêmaco Borba, PR', ar: 'https://forma3d.coddersmfm.com.br',
+    feito: 'Repaginado: catálogo funciona mesmo sem o servidor, imagens otimizadas.' },
+  { slug: 'acai-da-nove', nome: 'Açaí da Nove', seg: 'Gastronomia', local: 'Bela Vista, SP', ar: 'https://lightsalmon-gerbil-588942.hostingersite.com',
+    feito: 'Repaginado: página 14 vezes mais leve (de 1,7 MB para 120 KB).' },
+  { slug: 'brothers-barbershop', nome: 'Brothers Barbershop', seg: 'Barbearia', local: 'São Paulo, SP', ar: 'https://pink-cattle-424531.hostingersite.com',
+    feito: 'Repaginado: imagens otimizadas, ícone e busca configurados.' },
+  { slug: 'aldenaire-barbershop', nome: 'Aldenaire & Partners', seg: 'Barbearia', local: 'Modelo premium',
+    feito: 'Repaginado: busca, compartilhamento e acessibilidade das imagens.' },
+  { slug: 'dom-bigode', nome: 'Barbearia Dom Bigode', seg: 'Barbearia', local: 'Fila digital', ar: 'https://silver-woodpecker-555012.hostingersite.com',
+    feito: 'Entrada da fila digital: o cliente diz o nome e acompanha a vez pelo celular.' },
+  { slug: 'aurelia-capilar', nome: 'Aurelia Capilar', seg: 'Beleza e estética', local: 'Prótese capilar',
+    feito: 'Consertado e repaginado: estava sem estilo, agora carrega o visual completo sem depender de CDN.' },
+  { slug: 'leandro-filmmaker', nome: 'Leandro Lima', seg: 'Serviços', local: 'Filmmaker e fotógrafo',
+    feito: 'Repaginado: fotos de 87 MB reduzidas para 2,4 MB sem perder qualidade na tela.' },
+  { slug: 'helena-advocacia', nome: 'Helena Albuquerque Advocacia', seg: 'Serviços', local: 'São Paulo, SP',
+    feito: 'Repaginado: busca, compartilhamento e ícone configurados.' },
+  { slug: 'raiz-cardapio', nome: 'Raiz', seg: 'Gastronomia', local: 'Cardápio digital',
+    feito: 'Repaginado: cardápio de estação pronto para QR code na mesa.' }
+];

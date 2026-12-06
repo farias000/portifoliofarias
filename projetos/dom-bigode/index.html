@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="description" content="Fila digital da Barbearia Dom Bigode: entre na fila pelo celular e acompanhe sua vez.">
+<meta property="og:title" content="Dom Bigode">
+<meta property="og:description" content="Fila digital da Barbearia Dom Bigode: entre na fila pelo celular e acompanhe sua vez.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#14110d">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<title>Barbearia Dom Bigode</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f5f1ea;--card:#fff;--tx:#1c1a17;--mut:#7a746a;--ac:#b8862b;--bd:#e2dccf;--ok:#2f7d4f}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15130f;--card:#201d18;--tx:#f1ece2;--mut:#9b9384;--bd:#3a352c}}
+:root[data-theme="dark"]{--bg:#15130f;--card:#201d18;--tx:#f1ece2;--mut:#9b9384;--bd:#3a352c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:900px;margin:auto;padding:12px}
+nav{display:flex;gap:6px;margin-bottom:14px}
+nav button{flex:1;padding:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;font-size:15px;font-weight:600}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:12px}
+h2{margin:0 0 12px;font-size:22px}h3{margin:0 0 8px;font-size:16px}
+input,select{width:100%;padding:14px;font-size:17px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{padding:14px 18px;border:2px solid var(--bd);border-radius:999px;background:var(--card);color:var(--tx);font-size:16px}
+.chip.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.card.mine{background:rgba(47,125,79,.2);border-color:var(--ok)}.card.oth{background:rgba(192,57,43,.2);border-color:#c0392b}.card.np{background:#fff;color:#1c1a17;border-color:#ccc}.card.np .mut{color:#6b665d}
+.lg{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;margin-bottom:10px}.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px;border:1px solid #999}
+.btn{padding:14px 18px;border:0;border-radius:10px;background:var(--ac);color:#fff;font-size:16px;font-weight:700}
+.btn.big{width:100%;font-size:19px;padding:18px}
+.btn.g{background:var(--ok)}.btn.s{background:transparent;color:var(--mut);border:1px solid var(--bd)}
+.btn.sm{padding:8px 12px;font-size:14px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sp{justify-content:space-between}
+.mut{color:var(--mut);font-size:14px}
+.tag{font-size:12px;padding:3px 8px;border-radius:99px;background:var(--bd)}
+.tag.sv{background:var(--ac);color:#fff}
+.tot{font-size:26px;font-weight:800}
+.ov{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:left}
+.k{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.k div{background:var(--bg);border-radius:10px;padding:12px}.k b{display:block;font-size:20px}
+td input{padding:8px;font-size:14px}
+.ok{text-align:center;padding:30px 10px}.ok .n{font-size:44px;font-weight:800;color:var(--ok)}
+
+body.kb{background:#0f0d0b;max-width:none;padding:0;color:#fff}
+nav button.gear{flex:none;position:fixed;right:6px;bottom:6px;width:auto;padding:8px 12px;background:none;border:0;color:#fff;opacity:.2;font-size:20px}
+.kiosk{min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:12px;background:radial-gradient(circle at 50% 30%,#2a251e,#0f0d0b 70%)}
+.panel{position:relative;width:min(96vw,860px);height:min(92dvh,620px);border:1px solid #3a3226;border-radius:18px;background:rgba(20,18,15,.92);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:26px 100px 24px;text-align:center;overflow:hidden}
+.panel .c{position:absolute;width:26px;height:26px;border:0 solid #cdbb8f;opacity:.8}
+.c.a{top:12px;left:12px;border-top-width:1px;border-left-width:1px}.c.b{top:12px;right:12px;border-top-width:1px;border-right-width:1px}.c.d{bottom:12px;left:12px;border-bottom-width:1px;border-left-width:1px}.c.e{bottom:12px;right:12px;border-bottom-width:1px;border-right-width:1px}
+.pole{position:absolute;top:50%;margin-top:-65px;width:30px;height:130px;border-radius:15px;border:3px solid #ddd;background:repeating-linear-gradient(135deg,#b8862b 0 10px,#fff 10px 20px);background-size:28px 28px;animation:sp 1.6s linear infinite}
+.pole.l{left:34px}.pole.r{right:34px}
+@keyframes sp{to{background-position:0 28px}}
+.top{color:#c9973a;font-size:14px;letter-spacing:3px}
+.panel h1{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(30px,6vw,54px);line-height:1.05;letter-spacing:1px;color:#fff}
+.panel h1 span{display:block;color:#c9973a}
+.orn{display:flex;align-items:center;gap:10px;width:70%;color:#fff}.orn b{flex:1;height:1px;background:#fff;opacity:.7}
+.mid{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;padding:6px 0;overflow:hidden}
+.foot{display:flex;gap:12px;width:100%}
+.gb{flex:1;padding:16px;border:0;border-radius:8px;background:#c9973a;color:#15120e;font-size:17px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.gb.o{flex:none;background:none;border:1px solid #c9973a;color:#c9973a}
+.kin{width:100%;max-width:460px;background:none;border:0;border-bottom:2px solid #c9973a;border-radius:0;color:#fff;text-align:center;font-size:28px;padding:10px}
+.kc{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.kc button{padding:13px 20px;border:1.5px solid #c9973a;border-radius:999px;background:none;color:#fff;font-size:17px}
+.kc button.on{background:#c9973a;color:#15120e;font-weight:700}
+.msg{font-size:22px;line-height:1.5;color:#e8e0cf}
+@media(max-width:700px){.pole{display:none}.panel{padding:22px 20px}}
+.mo{width:84px;height:28px;color:#c9973a}.orn svg{width:48px;height:16px;color:#c9973a;flex:none}
+</style></head><body>
+<nav id="nav"></nav><div id="app"></div>
+<script>
+const KEY='barbearia_v1';
+const $=s=>document.querySelector(s);
+const R=v=>'R$ '+Number(v||0).toFixed(2).replace('.',',');
+const uid=()=>Math.random().toString(36).slice(2,9);
+let S;
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S)S={services:[{id:'s1',name:'Corte',price:40},{id:'s2',name:'Barba',price:30},{id:'s3',name:'Pigmentação',price:50},{id:'s4',name:'Alisamento',price:80}],products:[{id:'p1',name:'Pomada',price:35,stock:10}],queue:[],sales:[]};
+S.barbers=S.barbers||['Barbeiro 1','Barbeiro 2'];S.moves=S.moves||[];
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let view='guest',ownerOk=false,sel=new Set(),done=null,pay=null,tab='fin';
+const PIN='1234';
+function nav(){document.body.classList.toggle('kb',view==='guest');if(view==='guest'){$('#nav').innerHTML='<button class="gear" onclick="go(\'rec\')">⚙</button>';return}$('#nav').innerHTML=[['guest','Tablet'],['rec','Recepção'],['brb','Barbeiro'],['own','Dono']].map(([k,l])=>`<button class="${view===k?'on':''}" onclick="go('${k}')">${l}</button>`).join('')}
+function go(v){if(v==='own'&&!ownerOk){const p=prompt('PIN do dono:');if(p!==PIN)return;ownerOk=true}view=v;pay=null;render()}
+function svc(id){return S.services.find(x=>x.id===id)}
+function total(q){return q.services.reduce((a,id)=>a+(svc(id)?.price||0),0)+(q.extras||[]).reduce((a,e)=>a+e.price,0)}
+function render(){nav();$('#app').innerHTML=view==='guest'?guest():view==='rec'?rec():view==='brb'?brb():own()}
+let step=1,gname='',barber=null;
+const BARBERS=['Barbeiro 1','Barbeiro 2','Barbeiro 3','Barbeiro 4','Sem preferência'];
+const mo=c=>`<svg class="${c}" viewBox="0 0 120 40" fill="currentColor" aria-hidden="true"><path d="M60 16C52 8 40 8 30 12C20 16 12 14 6 6C8 20 16 32 30 32C42 32 50 26 60 22C70 26 78 32 90 32C104 32 112 20 114 6C108 14 100 16 90 12C80 8 68 8 60 16Z"/></svg>`;
+function ks(t1,t2,mid,foot,top){return`<div class="kiosk"><div class="panel"><i class="c a"></i><i class="c b"></i><i class="c d"></i><i class="c e"></i><div class="pole l"></div><div class="pole r"></div>${mo('mo')}<div class="top">${top||'BARBEARIA DOM BIGODE'}</div><h1>${t1}<span>${t2}</span></h1><div class="orn"><b></b>${mo('')}<b></b></div><div class="mid">${mid}</div><div class="foot">${foot}</div></div></div>`}
+function guest(){
+ if(done)return ks('TUDO CERTO,',esc(done.name).toUpperCase(),`<p class="msg">Você é o nº ${done.pos} da fila.<br>Fique à vontade, o Dom Bigode já te chama.</p>`,'');
+ const tp=`BARBEARIA DOM BIGODE · ${step}/3`;
+ if(step===1)return ks('BEM-VINDO','QUAL O SEU NOME?',`<input id="nm" class="kin" value="${esc(gname)}" placeholder="Digite seu nome" autocomplete="off">`,`<button class="gb" onclick="n1()">Próximo</button>`,tp);
+ if(step===2)return ks('O QUE VAMOS','FAZER HOJE?',`<div class="kc">${S.services.map(x=>`<button class="${sel.has(x.id)?'on':''}" onclick="tg('${x.id}')">${esc(x.name)}</button>`).join('')}</div>`,`<button class="gb o" onclick="step=1;render()">Voltar</button><button class="gb" onclick="n2()">Próximo</button>`,tp);
+ return ks('COM QUEM VOCÊ','QUER CORTAR?',`<div class="kc">${[...S.barbers,'Sem preferência'].map(x=>`<button class="${barber===x?'on':''}" data-b="${esc(x)}" onclick="barber=this.dataset.b;render()">${esc(x)}</button>`).join('')}</div>`,`<button class="gb o" onclick="step=2;render()">Voltar</button><button class="gb" onclick="enter()">Entrar na fila</button>`,tp)}
+function n1(){const n=$('#nm').value.trim();if(!n)return alert('Digite seu nome');gname=n;step=2;render()}
+function tg(id){sel.has(id)?sel.delete(id):sel.add(id);render()}
+function n2(){if(!sel.size)return alert('Escolha ao menos um serviço');step=3;render()}
+function enter(){if(!barber)return alert('Escolha um barbeiro ou "Sem preferência"');
+ S.queue.push({id:uid(),name:gname,services:[...sel],barber,extras:[],status:'wait',ts:Date.now()});save();
+ done={name:gname,pos:S.queue.filter(q=>q.status==='wait').length};sel=new Set();step=1;gname='';barber=null;render();setTimeout(()=>{done=null;render()},5000)}
+let me=null;
+function brb(){
+ if(!me||!S.barbers.includes(me))return`<div class="card"><h2>Quem é você?</h2><div class="chips">${S.barbers.map(b=>`<button class="chip" data-b="${esc(b)}" onclick="me=this.dataset.b;render()">${esc(b)}</button>`).join('')}</div></div>`;
+ const q=[...S.queue].sort((a,b)=>a.ts-b.ts);
+ const cl=c=>c.barber===me?'mine':(c.barber&&c.barber!=='Sem preferência')?'oth':'np';
+ return`<div class="card"><div class="row sp"><h2 style="margin:0">Fila — ${esc(me)}</h2><button class="btn s sm" onclick="me=null;render()">Trocar</button></div>
+ <div class="lg" style="margin-top:10px"><span><i style="background:#2f7d4f"></i>Seus clientes</span><span><i style="background:#fff"></i>Sem preferência</span><span><i style="background:#c0392b"></i>Outro barbeiro</span></div>
+ ${q.length?'':'<p class="mut">Ninguém na fila.</p>'}
+ ${q.map(c=>`<div class="card ${cl(c)}"><div class="row sp"><b>${esc(c.name)}</b><span class="tag ${c.status==='sv'?'sv':''}">${c.status==='sv'?'Em atendimento':'Aguardando'}</span></div>
+ <div class="mut">${c.services.map(id=>svc(id)?.name).join(' · ')} · 💈 ${esc(c.barber||'Sem preferência')}</div>
+ ${c.status==='wait'&&cl(c)!=='oth'?`<div style="margin-top:10px"><button class="btn sm" onclick="take('${c.id}')">Iniciar atendimento</button></div>`:''}</div>`).join('')}</div>`}
+function take(id){const c=S.queue.find(x=>x.id===id);if(!c.barber||c.barber==='Sem preferência')c.barber=me;c.status='sv';save();render()}
+function rec(){
+ const q=[...S.queue].sort((a,b)=>a.ts-b.ts);
+ return`<div class="card"><h2>Dom Bigode — Fila (${q.length})</h2>${q.length?'':'<p class="mut">Ninguém na fila.</p>'}
+ ${q.map(c=>pay===c.id?checkout(c):`<div class="card"><div class="row sp"><b>${c.name}</b><span class="tag ${c.status==='sv'?'sv':''}">${c.status==='sv'?'Em atendimento':'Aguardando'}</span></div>
+ <div class="mut">${c.services.map(id=>svc(id)?.name).join(' · ')} · 💈 ${c.barber||'Sem preferência'}</div>
+ <div class="row sp" style="margin-top:10px"><span class="tot">${R(total(c))}</span><div class="row">
+ ${c.status==='wait'?`<button class="btn sm" onclick="st('${c.id}','sv')">Iniciar</button>`:`<button class="btn g sm" onclick="pay='${c.id}';render()">Cobrar</button>`}
+ <button class="btn s sm" onclick="rm('${c.id}')">Remover</button></div></div></div>`).join('')}</div>`}
+function st(id,s){S.queue.find(x=>x.id===id).status=s;save();render()}
+function rm(id){if(confirm('Remover da fila?')){S.queue=S.queue.filter(x=>x.id!==id);save();render()}}
+function checkout(c){return`<div class="card" style="border-color:var(--ok)"><h3>Cobrança — ${c.name}</h3>
+ <table>${c.services.map(id=>`<tr><td>${svc(id)?.name}</td><td>${R(svc(id)?.price)}</td></tr>`).join('')}
+ ${(c.extras||[]).map(e=>`<tr><td>${e.name}</td><td>${R(e.price)}</td></tr>`).join('')}</table>
+ <div class="row" style="margin:10px 0"><select id="px" style="flex:1"><option value="">+ Adicionar produto</option>${S.products.filter(p=>p.stock>0).map(p=>`<option value="${p.id}">${p.name} — ${R(p.price)}</option>`).join('')}</select><button class="btn sm" onclick="addP('${c.id}')">Add</button></div>
+ <select id="pm"><option>Pix</option><option>Dinheiro</option><option>Cartão débito</option><option>Cartão crédito</option></select>
+ <div class="row sp" style="margin-top:12px"><span class="tot">${R(total(c))}</span><div class="row"><button class="btn s sm" onclick="pay=null;render()">Voltar</button><button class="btn g" onclick="fin('${c.id}')">Confirmar pagamento</button></div></div></div>`}
+function addP(id){const pid=$('#px').value;if(!pid)return;const p=S.products.find(x=>x.id===pid),c=S.queue.find(x=>x.id===id);c.extras.push({pid,name:p.name,price:p.price});save();render()}
+function fin(id){const c=S.queue.find(x=>x.id===id),m=$('#pm').value;
+ c.extras.forEach(e=>{const p=S.products.find(x=>x.id===e.pid);if(p)p.stock--});
+ S.sales.push({id:uid(),name:c.name,total:total(c),method:m,ts:Date.now(),items:[...c.services.map(i=>svc(i)?.name),...c.extras.map(e=>e.name)]});
+ S.queue=S.queue.filter(x=>x.id!==id);pay=null;save();render()}
+function own(){
+ const t0=new Date().setHours(0,0,0,0),td=S.sales.filter(s=>s.ts>=t0),sum=a=>a.reduce((x,s)=>x+s.total,0);
+ const mv=S.moves.filter(m=>m.ts>=t0),mt=t=>mv.filter(m=>m.type===t).reduce((x,m)=>x+m.value,0);
+ const tabs=`<div class="row" style="margin-bottom:12px">${[['fin','Financeiro'],['cx','Caixa'],['srv','Serviços'],['prd','Produtos'],['bar','Barbeiros']].map(([k,l])=>`<button class="btn sm ${tab===k?'':'s'}" onclick="tab='${k}';render()">${l}</button>`).join('')}<button class="btn s sm" onclick="ownerOk=false;go('guest')">Sair</button></div>`;
+ let b='';
+ if(tab==='fin')b=`<div class="k"><div><span class="mut">Hoje</span><b>${R(sum(td))}</b></div><div><span class="mut">Atendimentos</span><b>${td.length}</b></div><div><span class="mut">Ticket médio</span><b>${R(td.length?sum(td)/td.length:0)}</b></div></div>
+ <div class="k" style="margin-top:8px"><div><span class="mut">Entradas extras</span><b>${R(mt('in'))}</b></div><div><span class="mut">Saídas</span><b>${R(mt('out'))}</b></div><div><span class="mut">Saldo do dia</span><b>${R(sum(td)+mt('in')-mt('out'))}</b></div></div>
+ <h3 style="margin-top:16px">Por forma de pagamento (hoje)</h3>${['Pix','Dinheiro','Cartão débito','Cartão crédito'].map(m=>`<div class="row sp mut"><span>${m}</span><span>${R(sum(td.filter(s=>s.method===m)))}</span></div>`).join('')}
+ <h3 style="margin-top:16px">Últimas vendas</h3><div class="ov"><table>${[...S.sales].reverse().slice(0,30).map(s=>`<tr><td>${new Date(s.ts).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}</td><td>${s.name}</td><td>${s.items.join(', ')}</td><td>${s.method}</td><td><b>${R(s.total)}</b></td></tr>`).join('')||'<tr><td class="mut">Sem vendas.</td></tr>'}</table></div>`;
+ if(tab==='srv')b=list('services',false);
+ if(tab==='prd')b=list('products',true);
+ if(tab==='cx')b=`<h3>Lançar movimento no caixa</h3><div class="row"><select id="mt" style="flex:1"><option value="out">Saída (despesa/retirada)</option><option value="in">Entrada (suprimento)</option></select><input id="md" placeholder="Descrição" style="flex:2"><input id="mv" type="number" step="0.01" placeholder="Valor" style="flex:1"><button class="btn" onclick="addMv()">Lançar</button></div>
+ <h3 style="margin-top:16px">Movimentos</h3><div class="ov"><table>${[...S.moves].reverse().slice(0,40).map(m=>`<tr><td>${new Date(m.ts).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}</td><td>${esc(m.desc)}</td><td style="color:${m.type==='in'?'var(--ok)':'#c0392b'}"><b>${m.type==='in'?'+':'−'}${R(m.value)}</b></td><td><button class="btn s sm" onclick="delMv('${m.id}')">✕</button></td></tr>`).join('')||'<tr><td class="mut">Nenhum lançamento.</td></tr>'}</table></div>`;
+ if(tab==='bar')b=`<h3>Barbeiros</h3><div class="ov"><table>${S.barbers.map((n,i)=>`<tr><td>${esc(n)}</td><td style="width:60px"><button class="btn s sm" onclick="delBar(${i})">✕</button></td></tr>`).join('')||'<tr><td class="mut">Nenhum barbeiro.</td></tr>'}</table></div>
+ <div class="row" style="margin-top:12px"><input id="bn" placeholder="Nome do barbeiro" style="flex:1"><button class="btn" onclick="addBar()">Adicionar</button></div>`;
+ return`<div class="card"><h2>Dom Bigode — Painel do dono</h2>${tabs}${b}</div>`}
+function list(k,stock){return`<div class="ov"><table><tr><th>Nome</th><th>Preço</th>${stock?'<th>Estoque</th>':''}<th></th></tr>
+ ${S[k].map(x=>`<tr><td>${x.name}</td><td><input type="number" step="0.01" value="${x.price}" onchange="up('${k}','${x.id}','price',this.value)"></td>${stock?`<td><input type="number" value="${x.stock}" onchange="up('${k}','${x.id}','stock',this.value)"></td>`:''}<td><button class="btn s sm" onclick="del('${k}','${x.id}')">✕</button></td></tr>`).join('')}</table></div>
+ <div class="row" style="margin-top:12px"><input id="an" placeholder="Nome" style="flex:2"><input id="ap" type="number" step="0.01" placeholder="Preço" style="flex:1">${stock?'<input id="as" type="number" placeholder="Qtd" style="flex:1">':''}<button class="btn" onclick="add('${k}',${stock})">Adicionar</button></div>`}
+function up(k,id,f,v){S[k].find(x=>x.id===id)[f]=parseFloat(v)||0;save()}
+function del(k,id){if(confirm('Remover?')){S[k]=S[k].filter(x=>x.id!==id);save();render()}}
+function add(k,stock){const n=$('#an').value.trim(),p=parseFloat($('#ap').value);if(!n||isNaN(p))return;const o={id:uid(),name:n,price:p};if(stock)o.stock=parseInt($('#as').value)||0;S[k].push(o);save();render()}
+function addMv(){const d=$('#md').value.trim(),v=parseFloat($('#mv').value);if(!d||isNaN(v)||v<=0)return alert('Informe descrição e valor');S.moves.push({id:uid(),type:$('#mt').value,desc:d,value:v,ts:Date.now()});save();render()}
+function delMv(id){if(confirm('Remover lançamento?')){S.moves=S.moves.filter(m=>m.id!==id);save();render()}}
+function addBar(){const n=$('#bn').value.trim();if(!n)return;S.barbers.push(n);save();render()}
+function delBar(i){if(confirm('Remover barbeiro?')){S.barbers.splice(i,1);save();render()}}
+render();
+</script>
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body></html>

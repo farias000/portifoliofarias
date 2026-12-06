@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theodoro Pratas · Joias em prata 925</title>
+<meta name="description" content="Correntes, pulseiras e conjuntos em prata 925 com garantia vitalícia. Escolha suas peças e finalize o pedido pelo WhatsApp.">
+<meta property="og:title" content="Theodoro Pratas">
+<meta property="og:description" content="Joias em prata 925 com garantia vitalícia.">
+<meta property="og:image" content="img/logo.webp">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#262A36">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antic+Didone&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#262A36; --noite2:#1C1F29; --prata:#C9CDD6; --prata-clara:#EEF0F4; --cinza:#8C92A1; --tinta:#F7F8FA;
+  --didone:'Antic Didone','Didot','Bodoni 72',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noite);color:var(--prata-clara);font:300 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:1px solid var(--prata-clara);outline-offset:4px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:30;background:rgba(38,42,54,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,205,214,.14)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font:400 28px/1 var(--didone);letter-spacing:.06em;text-decoration:none}
+.logo small{font:400 11px var(--sans);letter-spacing:.42em;margin-left:10px;color:var(--cinza)}
+nav{display:flex;gap:28px;font-size:15px}
+nav a{text-decoration:none;color:var(--prata)}
+nav a:hover{color:#fff}
+.sacola-btn{white-space:nowrap;background:none;border:1px solid rgba(201,205,214,.35);border-radius:999px;padding:8px 16px;font-size:15px}
+.sacola-btn b{font-weight:500}
+
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:calc(100svh - 70px);display:grid;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding:64px 0}
+.hero h1{max-width:9.5ch;font:400 clamp(58px,8.4vw,124px)/.92 var(--didone);letter-spacing:-.01em;
+  background:linear-gradient(100deg,#9ba1af 0%,#f5f6f9 var(--l,35%),#a9afbc calc(var(--l,35%) + 18%),#e9ebf0 80%,#9ba1af 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:38ch;margin:28px 0 36px;color:var(--prata);font-size:19px}
+.cta{display:inline-flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:400;letter-spacing:.02em;background:var(--prata-clara);color:var(--noite);border:1px solid var(--prata-clara);transition:background .2s}
+.btn:hover{background:#fff}
+.btn.vazado{background:transparent;color:var(--prata-clara);border-color:rgba(201,205,214,.4)}
+.peca{position:relative}
+.peca img{width:100%;height:auto;border-radius:200px 200px 8px 8px;aspect-ratio:339/362;object-fit:cover;filter:saturate(.25) contrast(1.05)}
+.peca figcaption{margin-top:14px;font-size:14px;color:var(--cinza)}
+.diamantes{position:absolute;inset:auto 0 0 0;height:38%;background:url(img/diamantes.webp) center bottom/cover no-repeat;opacity:.18;pointer-events:none;mask-image:linear-gradient(transparent,#000 70%);-webkit-mask-image:linear-gradient(transparent,#000 70%)}
+
+/* faixa garantias */
+.garantias{border-block:1px solid rgba(201,205,214,.14);background:var(--noite2)}
+.garantias .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.garantias div{padding:26px 22px;border-left:1px solid rgba(201,205,214,.1)}
+.garantias div:first-child{border-left:0;padding-left:0}
+.garantias b{display:block;font:400 22px/1.2 var(--didone);color:#fff}
+.garantias span{font-size:14px;color:var(--cinza)}
+
+/* catálogo */
+.catalogo{background:var(--tinta);color:var(--noite);padding:96px 0}
+.catalogo .topo{display:flex;align-items:end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+h2{font:400 clamp(44px,6vw,80px)/1 var(--didone)}
+.filtros{display:flex;gap:6px;flex-wrap:wrap}
+.filtros button{border:1px solid #cfd2da;background:#fff;border-radius:999px;padding:8px 18px;font-size:15px}
+.filtros button[aria-pressed="true"]{background:var(--noite);border-color:var(--noite);color:#fff}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.prod{display:flex;flex-direction:column}
+.vitrine{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:radial-gradient(120% 90% at 30% 20%,#ffffff 0%,#e4e7ed 55%,#cfd3dc 100%);display:grid;place-items:center}
+.vitrine svg{width:78%;height:auto;filter:drop-shadow(0 10px 14px rgba(38,42,54,.25))}
+.selo{position:absolute;top:14px;left:14px;background:var(--noite);color:#fff;font-size:13px;padding:4px 12px;border-radius:999px}
+.prod h3{font:400 28px/1.1 var(--didone);margin:18px 0 6px}
+.prod p{font-size:15px;color:#5b6170;flex:1}
+.linha{display:flex;align-items:center;justify-content:space-between;margin-top:16px;gap:10px}
+.preco{font-size:20px;font-weight:400}
+.preco s{font-size:15px;color:#8c92a1;margin-right:6px}
+.preco small{display:block;font-size:13px;color:#8c92a1}
+.add{border:1px solid var(--noite);background:transparent;border-radius:999px;padding:10px 20px;font-size:15px;transition:background .2s,color .2s}
+.add:hover,.add.ok{background:var(--noite);color:#fff}
+
+/* história */
+.historia{padding:110px 0}
+.historia .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.historia p{color:var(--prata);max-width:60ch;margin-bottom:18px;font-size:18px}
+.cuidados{margin-top:34px;border-top:1px solid rgba(201,205,214,.2)}
+.cuidados details{border-bottom:1px solid rgba(201,205,214,.2);padding:18px 0}
+.cuidados summary{cursor:pointer;font:400 22px var(--didone);list-style:none;display:flex;justify-content:space-between}
+.cuidados summary::after{content:'+';font-family:var(--sans);color:var(--cinza)}
+.cuidados details[open] summary::after{content:'–'}
+.cuidados details p{margin:10px 0 0;font-size:16px}
+
+footer{background:var(--noite2);padding:48px 0 90px;color:var(--cinza);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:var(--prata-clara);font:400 22px var(--didone);display:block;margin-bottom:6px}
+
+/* gaveta */
+.gaveta{position:fixed;inset:0;z-index:60;display:flex;justify-content:flex-end;visibility:hidden}
+.gaveta.on{visibility:visible}
+.fundo{position:absolute;inset:0;background:rgba(10,12,18,.55);opacity:0;transition:opacity .3s}
+.gaveta.on .fundo{opacity:1}
+.painel{position:relative;width:min(440px,100%);height:100%;background:var(--tinta);color:var(--noite);padding:28px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto}
+.gaveta.on .painel{transform:none}
+.painel h2{font-size:40px;margin-bottom:6px}
+.fechar{position:absolute;top:22px;right:22px;background:none;border:0;font-size:28px;line-height:1}
+.itens{margin:18px 0;flex:none}
+.it{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #dde0e6}
+.it small{color:#6b7180}
+.it .q{display:flex;gap:8px;align-items:center}
+.it .q button{width:28px;height:28px;border-radius:50%;border:1px solid #c5c9d2;background:#fff}
+.vazio{color:#6b7180;padding:20px 0}
+form label{display:block;font-size:14px;color:#5b6170;margin-top:14px}
+form input,form select{width:100%;margin-top:6px;padding:12px 14px;border:1px solid #cfd2da;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:var(--noite)}
+.envio{display:grid;gap:8px;margin-top:8px}
+.envio label{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #cfd2da;border-radius:8px;padding:12px 14px;margin:0;color:var(--noite);background:#fff;cursor:pointer}
+.envio input{width:auto;margin:0 10px 0 0}
+.envio label:has(input:checked){border-color:var(--noite);box-shadow:inset 0 0 0 1px var(--noite)}
+.total{display:flex;justify-content:space-between;font-size:20px;margin:22px 0 14px}
+.painel .btn{width:100%;text-align:center;background:var(--noite);color:#fff;border-color:var(--noite)}
+.erro{color:#b3261e;font-size:14px;margin-top:8px;min-height:1em}
+
+@media (max-width:900px){
+  nav{display:none}
+  .logo small{display:none}
+  .hero .wrap{grid-template-columns:1fr;padding:40px 0 56px;gap:36px}
+  .peca{max-width:340px}
+  .garantias .wrap{grid-template-columns:1fr 1fr}
+  .garantias div{padding:20px 0;border-left:0}
+  .grade{grid-template-columns:1fr 1fr;gap:18px}
+  .prod h3{font-size:22px}
+  .linha{flex-direction:column;align-items:flex-start}
+  .historia .wrap{grid-template-columns:1fr;gap:20px}
+}
+@media (max-width:520px){.grade{grid-template-columns:1fr}.linha{flex-direction:row;align-items:center}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">THEODORO<small>PRATAS</small></a>
+    <nav aria-label="Seções"><a href="#joias">Joias</a><a href="#historia">Nossa história</a><a href="#cuidados">Cuidados</a></nav>
+    <button class="sacola-btn" id="abrir" type="button">Sacola · <b id="cont">0</b></button>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <h1 id="brilho">Prata 925 que dura para sempre.</h1>
+      <p>Correntes, pulseiras e conjuntos com preço justo e garantia vitalícia. Escolha suas peças e finalize o pedido com a gente pelo WhatsApp.</p>
+      <div class="cta"><a class="btn" href="#joias">Ver as joias</a><a class="btn vazado" href="#historia">Conhecer a Theodoro</a></div>
+    </div>
+    <figure class="peca">
+      <img decoding="async" fetchpriority="high" src="img/cadeado-cubana.webp" alt="Correntes cubanas em prata 925 com fecho de cadeado" width="339" height="362" fetchpriority="high">
+      <figcaption>Corrente cubana com fecho cadeado, feita sob encomenda.</figcaption>
+    </figure>
+  </div>
+  <div class="diamantes" aria-hidden="true"></div>
+</section>
+
+<div class="garantias">
+  <div class="wrap">
+    <div><b>Prata 925</b><span>com certificado em cada peça</span></div>
+    <div><b>Garantia vitalícia</b><span>no banho e nos fechos</span></div>
+    <div><b>Entrega no Brasil</b><span>padrão grátis, expressa ou no mesmo dia</span></div>
+    <div><b>Embalagem presente</b><span>caixa e bolsinha em todas</span></div>
+  </div>
+</div>
+
+<main class="catalogo" id="joias">
+  <div class="wrap">
+    <div class="topo">
+      <h2>As joias</h2>
+      <div class="filtros" role="group" aria-label="Filtrar joias">
+        <button type="button" data-f="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-f="corrente" aria-pressed="false">Correntes</button>
+        <button type="button" data-f="pulseira" aria-pressed="false">Pulseiras</button>
+        <button type="button" data-f="conjunto" aria-pressed="false">Conjuntos</button>
+      </div>
+    </div>
+    <div class="grade" id="grade"></div>
+  </div>
+</main>
+
+<section class="historia" id="historia">
+  <div class="wrap">
+    <h2>Desde 2010, peça por peça.</h2>
+    <div>
+      <p>A Theodoro Pratas nasceu em 2010 pelas mãos de Theodoro Silva, com uma ideia simples: joia boa não precisa custar o preço de ouro. Cada peça é feita em prata 925 e passa por acabamento artesanal antes de chegar até você.</p>
+      <p>Trabalhamos com técnicas tradicionais de joalheria e um desenho atual: elos firmes, fechos seguros e brilho que aguenta o dia a dia.</p>
+      <div class="cuidados" id="cuidados">
+        <details><summary>Como cuidar da sua prata</summary><p>Guarde separada, em local seco. Evite perfume, cloro e piscina. Para limpar, use flanela própria para prata; nunca pasta de dente.</p></details>
+        <details><summary>Prata escureceu. E agora?</summary><p>É natural: a prata 925 reage ao ar e ao suor. Traga ou envie a peça e fazemos a limpeza e o polimento sem custo, pela garantia vitalícia.</p></details>
+        <details><summary>Trocas e devoluções</summary><p>Você tem 7 dias após o recebimento para trocar ou devolver, com a peça sem uso e na embalagem original.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Theodoro Pratas</b>Av. Paulista, 1000 — São Paulo, SP<br>contato@theodoropratas.com.br</div>
+    <div>© <span id="ano"></span> Theodoro Pratas<br>Site por CoddersMFM</div>
+  </div>
+</footer>
+
+<div class="gaveta" id="gaveta" aria-hidden="true">
+  <div class="fundo" data-fechar></div>
+  <aside class="painel" role="dialog" aria-modal="true" aria-labelledby="tSacola">
+    <button class="fechar" type="button" data-fechar aria-label="Fechar sacola">×</button>
+    <h2 id="tSacola">Sacola</h2>
+    <div class="itens" id="itens"></div>
+    <form id="pedido" novalidate>
+      <label>Nome completo<input name="nome" autocomplete="name" required></label>
+      <label>CEP<input name="cep" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" required></label>
+      <label>Endereço e número<input name="end" autocomplete="street-address" required></label>
+      <label style="margin-top:18px">Entrega</label>
+      <div class="envio">
+        <label><span><input type="radio" name="envio" value="Padrão" data-v="0" checked>Padrão · 5 a 8 dias úteis</span><span>Grátis</span></label>
+        <label><span><input type="radio" name="envio" value="Expressa" data-v="15">Expressa · 2 a 3 dias úteis</span><span>R$ 15,00</span></label>
+        <label><span><input type="radio" name="envio" value="Mesmo dia (São Paulo)" data-v="25">Mesmo dia · só capital SP</span><span>R$ 25,00</span></label>
+      </div>
+      <div class="total"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <button class="btn" type="submit">Finalizar pelo WhatsApp</button>
+      <p class="erro" id="erro" role="alert"></p>
+    </form>
+  </aside>
+</div>
+
+<script>
+// Troque pelo WhatsApp da loja:
+const WHATSAPP = '5511999999999';
+
+const JOIAS = [
+  {id:1,tipo:'corrente',nome:'Corrente Elegance',preco:499.90,de:null,desc:'Elos delicados com pingente de zircônia.',selo:'Novo',arte:'pingente'},
+  {id:2,tipo:'pulseira',nome:'Pulseira Infinity',preco:319.90,de:399.90,desc:'Ajustável, com o símbolo do infinito.',selo:'-20%',arte:'infinito'},
+  {id:3,tipo:'conjunto',nome:'Conjunto Elegance',preco:799.90,de:null,desc:'Corrente e pulseira combinando. Vai em caixa de presente.',selo:null,arte:'conjunto'},
+  {id:4,tipo:'corrente',nome:'Corrente Bold',preco:599.90,de:null,desc:'Elos robustos e pingente geométrico.',selo:null,arte:'grumet'},
+  {id:5,tipo:'pulseira',nome:'Pulseira Minimal',preco:349.90,de:null,desc:'Fio fino e liso, para usar todo dia.',selo:'Mais vendida',arte:'minimal'},
+  {id:6,tipo:'corrente',nome:'Corrente Diamond',preco:899.90,de:null,desc:'Corrente premium com pingente de zircônia lapidada.',selo:null,arte:'diamante'}
+];
+
+// ilustrações das peças (SVG em linha, prateado)
+const G = `<defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a90a0"/><stop offset=".45" stop-color="#f4f5f8"/><stop offset=".7" stop-color="#9aa0ae"/><stop offset="1" stop-color="#d9dce3"/></linearGradient></defs>`;
+function elos(n,cx,cy,r,rx,ry,ini,fim){let s='';for(let i=0;i<n;i++){const a=ini+(fim-ini)*i/(n-1),x=cx+r*Math.cos(a),y=cy+r*Math.sin(a),deg=a*180/Math.PI+90;s+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${rx}" ry="${ry}" transform="rotate(${(i%2?deg:deg+90).toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})" fill="none" stroke="url(#ag)" stroke-width="${rx>8?4:2.4}"/>`}return s}
+const ARTE = {
+  pingente:()=>`<svg viewBox="0 0 200 220">${G}${elos(34,100,40,80,6,3.6,.35,Math.PI-.35)}<path d="M100 128 l14 18 -14 30 -14 -30z" fill="url(#ag)" stroke="#7d8393" stroke-width="1"/><circle cx="100" cy="126" r="4" fill="none" stroke="url(#ag)" stroke-width="2.4"/></svg>`,
+  grumet:()=>`<svg viewBox="0 0 200 220">${G}${elos(22,100,30,86,11,7,.3,Math.PI-.3)}<rect x="86" y="128" width="28" height="28" transform="rotate(45 100 142)" fill="none" stroke="url(#ag)" stroke-width="5"/></svg>`,
+  diamante:()=>`<svg viewBox="0 0 200 220">${G}${elos(40,100,36,82,5,3,.35,Math.PI-.35)}<path d="M82 132 h36 l10 12 -28 34 -28 -34z" fill="url(#ag)" stroke="#6f7585" stroke-width="1.2"/><path d="M72 144 h56 M90 132 l-4 12 14 34 14 -34 -4 -12" fill="none" stroke="#6f7585" stroke-width="1"/></svg>`,
+  infinito:()=>`<svg viewBox="0 0 200 200">${G}${elos(30,100,100,70,6,3.6,0,Math.PI*1.75)}<path d="M76 100 c0-16 22-16 24 0 s24 16 24 0 -22-16 -24 0 -24 16 -24 0z" fill="none" stroke="url(#ag)" stroke-width="5"/></svg>`,
+  minimal:()=>`<svg viewBox="0 0 200 200">${G}<ellipse cx="100" cy="100" rx="72" ry="58" fill="none" stroke="url(#ag)" stroke-width="7"/><ellipse cx="100" cy="100" rx="72" ry="58" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="40 160" stroke-dashoffset="20"/></svg>`,
+  conjunto:()=>`<svg viewBox="0 0 220 220">${G}${elos(30,110,30,78,6,3.6,.4,Math.PI-.4)}<path d="M110 112 l9 12 -9 20 -9 -20z" fill="url(#ag)"/>${elos(22,110,182,30,5,3,0,Math.PI*1.9)}</svg>`
+};
+const brl = v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const sacola = new Map();
+
+function grade(f='todas'){
+  document.getElementById('grade').innerHTML = JOIAS.filter(j=>f==='todas'||j.tipo===f).map(j=>`
+    <article class="prod">
+      <div class="vitrine" role="img" aria-label="Ilustração: ${j.nome}">${j.selo?`<span class="selo">${j.selo}</span>`:''}${ARTE[j.arte]()}</div>
+      <h3>${j.nome}</h3><p>${j.desc}</p>
+      <div class="linha"><div class="preco">${j.de?`<s>${brl(j.de)}</s>`:''}${brl(j.preco)}<small>ou 10x de ${brl(j.preco/10)}</small></div>
+      <button class="add${sacola.has(j.id)?' ok':''}" type="button" data-id="${j.id}">${sacola.has(j.id)?'Na sacola':'Pôr na sacola'}</button></div>
+    </article>`).join('');
+}
+document.querySelector('.filtros').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  document.querySelectorAll('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  grade(b.dataset.f);
+});
+document.getElementById('grade').addEventListener('click',e=>{
+  const b=e.target.closest('.add'); if(!b) return;
+  const id=+b.dataset.id; sacola.set(id,(sacola.get(id)||0)+1);
+  b.classList.add('ok'); b.textContent='Na sacola'; render(); abrir();
+});
+
+const gav=document.getElementById('gaveta');
+function abrir(){gav.classList.add('on');gav.setAttribute('aria-hidden','false');gav.querySelector('.fechar').focus()}
+function fechar(){gav.classList.remove('on');gav.setAttribute('aria-hidden','true')}
+document.getElementById('abrir').onclick=abrir;
+gav.addEventListener('click',e=>{ if(e.target.hasAttribute('data-fechar')) fechar();
+  const q=e.target.dataset.q; if(q){const id=+e.target.dataset.id,n=(sacola.get(id)||0)+(+q); n>0?sacola.set(id,n):sacola.delete(id); render(); grade(document.querySelector('.filtros [aria-pressed="true"]').dataset.f)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')fechar()});
+document.getElementById('pedido').addEventListener('change',render);
+
+function frete(){return +document.querySelector('input[name="envio"]:checked').dataset.v}
+function render(){
+  let n=0,t=0; sacola.forEach((q,id)=>{n+=q;t+=q*JOIAS.find(j=>j.id===id).preco});
+  document.getElementById('cont').textContent=n;
+  document.getElementById('itens').innerHTML = n? [...sacola].map(([id,q])=>{const j=JOIAS.find(x=>x.id===id);return `<div class="it"><div>${j.nome}<br><small>${brl(j.preco)}</small></div><div class="q"><button type="button" data-q="-1" data-id="${id}" aria-label="Tirar uma">−</button>${q}<button type="button" data-q="1" data-id="${id}" aria-label="Pôr mais uma">+</button></div></div>`}).join('') : '<p class="vazio">Sua sacola está vazia. Escolha uma joia na vitrine.</p>';
+  document.getElementById('total').textContent=brl(t+(n?frete():0));
+}
+document.getElementById('pedido').addEventListener('submit',e=>{
+  e.preventDefault(); const f=new FormData(e.target), erro=document.getElementById('erro');
+  if(!sacola.size){erro.textContent='Coloque ao menos uma joia na sacola.';return}
+  for(const k of ['nome','cep','end']) if(!String(f.get(k)).trim()){erro.textContent='Preencha nome, CEP e endereço para calcular a entrega.';e.target.elements[k].focus();return}
+  erro.textContent='';
+  let t=0; const linhas=[...sacola].map(([id,q])=>{const j=JOIAS.find(x=>x.id===id);t+=q*j.preco;return `${q}x ${j.nome} — ${brl(q*j.preco)}`});
+  const msg=`Olá! Quero finalizar meu pedido na Theodoro Pratas:\n\n${linhas.join('\n')}\nEntrega: ${f.get('envio')} (${frete()?brl(frete()):'grátis'})\nTotal: ${brl(t+frete())}\n\nNome: ${f.get('nome')}\nCEP: ${f.get('cep')}\nEndereço: ${f.get('end')}\n\nPode me mandar a chave PIX?`;
+  window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+
+// o brilho da prata acompanha o cursor
+const h1=document.getElementById('brilho');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.getElementById('hero').addEventListener('pointermove',e=>{const r=h1.getBoundingClientRect();h1.style.setProperty('--l',Math.max(0,Math.min(80,(e.clientX-r.left)/r.width*100))+'%')});
+}
+document.getElementById('ano').textContent=new Date().getFullYear();
+grade(); render();
+</script>
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>

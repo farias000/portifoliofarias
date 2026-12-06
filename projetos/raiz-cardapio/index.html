@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Cozinha de estação, fogo de verdade, memória afetiva. Conheça o cardápio do Raiz.">
+<meta property="og:title" content="Raiz — Cardápio">
+<meta property="og:description" content="Cozinha de estação, fogo de verdade, memória afetiva. Conheça o cardápio do Raiz.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#16130f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raiz — Cardápio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#15130e;
+    --surface:#1d1a13;
+    --ink:#f4efe3;
+    --mut:#a89d84;
+    --gold:#cfa233;
+    --wine:#7a2e2e;
+    --line:#f4efe322;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  html,body{background:var(--bg);color:var(--ink);min-height:100%}
+  body{
+    font-family:'Inter',sans-serif;
+    line-height:1.5;
+    background-image:
+      radial-gradient(ellipse at top, #201c14 0%, #15130e 60%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/></svg>");
+    background-attachment:fixed;
+  }
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-0.01em}
+  .tagline{font-family:'Fraunces',serif;font-style:italic;font-weight:500}
+
+  /* HERO */
+  .hero{
+    min-height:88vh;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:60px 24px;
+    border-bottom:1px solid var(--line);
+  }
+  .hero .eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:.14em;margin-bottom:22px}
+  .hero h1{font-size:clamp(3.2rem,11vw,6.2rem);line-height:.95}
+  .hero .tagline{color:var(--mut);font-size:1.15rem;margin-top:20px}
+  .rule{
+    width:64px;height:1px;background:var(--gold);margin:28px auto;
+  }
+  .hero .scroll-hint{color:var(--mut);font-size:.75rem;margin-top:40px;letter-spacing:.08em}
+
+  /* NAV */
+  nav{
+    position:sticky;top:0;z-index:20;
+    background:#15130ee6;backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    display:flex;gap:4px;padding:14px 20px;
+    overflow-x:auto;scrollbar-width:none;
+    max-width:760px;margin:0 auto;
+  }
+  nav::-webkit-scrollbar{display:none}
+  nav a{
+    flex:none;font-size:.8rem;color:var(--mut);text-decoration:none;
+    padding:6px 14px;border-radius:100px;border:1px solid var(--line);white-space:nowrap;
+  }
+  nav a:hover{border-color:var(--gold);color:var(--ink)}
+
+  main{max-width:760px;margin:0 auto;padding:0 24px 100px}
+
+  .divider{
+    display:flex;align-items:center;gap:14px;
+    padding:64px 0 30px;
+  }
+  .divider .line{flex:1;height:1px;background:var(--line)}
+  .divider .diamond{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
+
+  section.cat{scroll-margin-top:76px}
+  section.cat .cat-head{margin-bottom:26px}
+  section.cat h2{font-size:1.9rem}
+  section.cat .cat-note{color:var(--mut);font-family:'Fraunces',serif;font-style:italic;font-size:.95rem;margin-top:4px}
+
+  .item{padding:18px 0;border-top:1px solid var(--line)}
+  .item:last-child{border-bottom:1px solid var(--line)}
+  .item .row{display:flex;align-items:baseline;gap:8px}
+  .item .name{font-weight:600;font-size:1.02rem;white-space:nowrap}
+  .item .leader{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px)}
+  .item .price{font-family:'Fraunces',serif;color:var(--gold);font-size:1rem;white-space:nowrap}
+  .item .desc{color:var(--mut);font-size:.85rem;margin-top:5px;max-width:48ch}
+  .item .tag{
+    display:inline-block;font-size:.68rem;color:var(--wine);
+    border:1px solid var(--wine);border-radius:100px;
+    padding:1px 8px;margin-top:8px;letter-spacing:.03em;
+  }
+
+  footer{
+    text-align:center;padding:50px 24px 70px;color:var(--mut);
+    font-size:.8rem;border-top:1px solid var(--line);margin-top:40px;
+  }
+  footer .tagline{color:var(--ink);font-size:1.1rem;margin-bottom:10px}
+
+  @media(max-width:520px){
+    .item .row{flex-wrap:wrap}
+    .item .leader{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="eyebrow">COZINHA DE ESTAÇÃO · DESDE 2019</div>
+  <h1>Raiz</h1>
+  <div class="rule"></div>
+  <p class="tagline">Ingredientes da estação, fogo de verdade, memória afetiva.</p>
+  <p class="scroll-hint">role para ver o cardápio</p>
+</div>
+
+<nav>
+  <a href="#entradas">Entradas</a>
+  <a href="#principais">Pratos principais</a>
+  <a href="#sobremesas">Sobremesas</a>
+  <a href="#bebidas">Bebidas</a>
+</nav>
+
+<main>
+
+  <section class="cat" id="entradas">
+    <div class="cat-head">
+      <h2>Entradas</h2>
+      <div class="cat-note">Para começar bem</div>
+    </div>
+
+    <div class="item">
+      <div class="row"><span class="name">Pão de fermentação natural</span><span class="leader"></span><span class="price">R$ 22</span></div>
+      <div class="desc">Manteiga de ervas frescas e sal defumado da casa</div>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Burrata com tomates assados</span><span class="leader"></span><span class="price">R$ 38</span></div>
+      <div class="desc">Manjericão, azeite trufado, torrada de fermentação lenta</div>
+      <span class="tag">vegetariano</span>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Ceviche de peixe branco</span><span class="leader"></span><span class="price">R$ 42</span></div>
+      <div class="desc">Leite de tigre, milho crocante, coentro, pimenta biquinho</div>
+    </div>
+  </section>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <section class="cat" id="principais">
+    <div class="cat-head">
+      <h2>Pratos principais</h2>
+      <div class="cat-note">Feitos na hora, no seu tempo</div>
+    </div>
+
+    <div class="item">
+      <div class="row"><span class="name">Risoto de cogumelos selvagens</span><span class="leader"></span><span class="price">R$ 58</span></div>
+      <div class="desc">Parmesão 24 meses, azeite de trufa negra</div>
+      <span class="tag">vegetariano</span>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Peixe do dia grelhado</span><span class="leader"></span><span class="price">R$ 72</span></div>
+      <div class="desc">Legumes da estação, molho beurre blanc, ervas do jardim</div>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Costela lenta 12 horas</span><span class="leader"></span><span class="price">R$ 68</span></div>
+      <div class="desc">Purê de mandioquinha, jus reduzido, farofa crocante</div>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Massa fresca ao pesto</span><span class="leader"></span><span class="price">R$ 49</span></div>
+      <div class="desc">Manjericão da horta, castanhas tostadas, pecorino</div>
+      <span class="tag">vegetariano</span>
+    </div>
+  </section>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <section class="cat" id="sobremesas">
+    <div class="cat-head">
+      <h2>Sobremesas</h2>
+      <div class="cat-note">Para fechar com chave de ouro</div>
+    </div>
+
+    <div class="item">
+      <div class="row"><span class="name">Pavê de doce de leite</span><span class="leader"></span><span class="price">R$ 26</span></div>
+      <div class="desc">Café torrado na hora e avelãs caramelizadas</div>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Tarte tatin</span><span class="leader"></span><span class="price">R$ 28</span></div>
+      <div class="desc">Sorvete de creme artesanal, caramelo salgado</div>
+    </div>
+  </section>
+
+  <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line"></span></div>
+
+  <section class="cat" id="bebidas">
+    <div class="cat-head">
+      <h2>Bebidas</h2>
+      <div class="cat-note">Vinhos, drinks autorais e sem álcool</div>
+    </div>
+
+    <div class="item">
+      <div class="row"><span class="name">Taça de vinho da casa</span><span class="leader"></span><span class="price">R$ 24</span></div>
+      <div class="desc">Tinto ou branco — consulte a carta completa</div>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Limonada com hortelã</span><span class="leader"></span><span class="price">R$ 14</span></div>
+      <div class="desc">Espremida e feita na hora</div>
+    </div>
+    <div class="item">
+      <div class="row"><span class="name">Água com gás</span><span class="leader"></span><span class="price">R$ 9</span></div>
+      <div class="desc">500ml</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="tagline">Bom apetite.</div>
+  Rua das Palmeiras, 128 — Barra Bonita, SP · Ter a Dom, 12h às 23h
+</footer>
+
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>

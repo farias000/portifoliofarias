@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matilha Tattoo | Realismo black &amp; grey em São Paulo</title>
+<meta name="description" content="Estúdio privado de tatuagem na Vila Olímpia, São Paulo. Black &amp; grey, realismo e fine line com Kaue Cirqueira e Pedro Prado.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Matilha Tattoo">
+<meta property="og:description" content="Realismo black &amp; grey em São Paulo. Veja uma peça nascer na pele.">
+<meta property="og:image" content="assets/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face { font-family: 'Archivo'; src: url(assets/fontes/archivo.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: 'Grenze Gotisch'; src: url(assets/fontes/grenze-gotisch.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+body { margin: 0; background: #000; }
+a { color: #f2f0ed; }
+a:hover { color: #c9c4be; }
+.mt { --vh: 100vh; --pele: #e3c7b8; position: relative; background: #000; color: #f2f0ed; font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+@supports (height: 100svh) { .mt { --vh: 100svh; } }
+.mt[data-modo="estatico"] { --vh: 860px; }
+.mt *, .mt *::before, .mt *::after { box-sizing: border-box; }
+:where(.mt) :is(h1, h2, h3, p, ol, figure) { margin: 0; }
+.mt img { max-width: 100%; }
+.mt :focus-visible { outline: 2px solid #f2f0ed; outline-offset: 4px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gotica { font-family: 'Grenze Gotisch', Georgia, serif; }
+
+.marca { position: fixed; top: 16px; left: clamp(16px, 3vw, 40px); z-index: 40; display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; mix-blend-mode: difference; pointer-events: none; }
+.marca img { display: block; width: 36px; height: 36px; border-radius: 50%; }
+
+.sessao { position: relative; height: calc(var(--vh) * 5.2); background: #000; }
+.palco { position: sticky; top: 0; height: var(--vh); overflow: hidden; display: grid; grid-template-columns: minmax(420px, .86fr) minmax(0, 1fr); }
+.palco-texto { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: 104px clamp(28px, 4vw, 64px) 44px; background: #000; }
+.local { color: #9a958f; font-size: 15px; }
+.titulo-sessao { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 200; font-size: clamp(84px, 10.8vw, 196px); line-height: .8; letter-spacing: -.02em; margin: 20px 0 28px; }
+.sub-sessao { font-size: clamp(19px, 1.6vw, 24px); line-height: 1.4; color: #e4e1dd; max-width: 28ch; text-wrap: balance; }
+.painel { display: flex; flex-direction: column; gap: 22px; }
+.lista-etapas { list-style: none; padding: 0; display: grid; gap: 4px; }
+.lista-etapas li { display: flex; align-items: baseline; gap: 16px; font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 600; font-size: clamp(30px, 2.7vw, 44px); line-height: 1.12; color: #3f3c39; transition: color .4s ease; }
+.lista-etapas li span { width: 16px; font-family: 'Archivo', sans-serif; font-weight: 500; font-size: 13px; color: inherit; }
+.lista-etapas li[data-on="1"] { color: #f2f0ed; }
+.lista-etapas li[data-feito="1"] { color: #77736f; }
+.descricoes { position: relative; min-height: 104px; }
+.etapa { position: absolute; left: 0; right: 0; top: 0; max-width: 40ch; font-size: 18px; line-height: 1.55; color: #c9c4be; opacity: 0; transform: translateY(10px); transition: opacity .45s ease, transform .45s ease; }
+.etapa strong { display: none; }
+.etapa[data-on="1"] { opacity: 1; transform: none; }
+.dica-rolar { display: inline-block; width: 1px; height: 30px; margin-left: 12px; vertical-align: middle; background: linear-gradient(#f2f0ed, transparent); animation: rolar 1.8s ease-in-out infinite; transform-origin: top; }
+@keyframes rolar { 0% { transform: scaleY(0); opacity: 1; } 60% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+.barra { position: relative; height: 2px; background: #262523; overflow: hidden; }
+.barra-fill { position: absolute; inset: 0; background: #f2f0ed; transform-origin: 0 50%; transform: scaleX(0); }
+.legenda-final { font-size: 14px; color: #9a958f; opacity: 0; transition: opacity .6s ease; }
+.legenda-final[data-on="1"] { opacity: 1; }
+.tela { position: relative; overflow: hidden; background: var(--pele); }
+.tela canvas, .tela img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.tela img { object-fit: cover; object-position: 47% 52%; opacity: 0; transition: opacity .6s ease; }
+.tela canvas { opacity: 0; transition: opacity 1s ease; }
+.tela[data-gl="ok"] canvas { opacity: 1; }
+.tela[data-gl="falhou"] img { opacity: 1; }
+
+@media (max-width: 899px) {
+  .palco { display: block; }
+  .tela { position: absolute; inset: 0; }
+  .palco-texto { position: absolute; inset: 0; padding: 0; background: transparent; pointer-events: none; }
+  .topo-sessao { padding: 92px 22px 0; opacity: var(--fade, 1); }
+  .local { color: #3b302a; font-size: 14px; }
+  .titulo-sessao { font-size: clamp(76px, 29vw, 160px); color: #000; margin: 14px 0 16px; }
+  .sub-sessao { color: #241d19; font-size: 18px; }
+  .painel { gap: 16px; padding: 88px 22px calc(24px + env(safe-area-inset-bottom)); background: linear-gradient(to top, rgba(0, 0, 0, .95) 58%, rgba(0, 0, 0, 0)); }
+  .lista-etapas { display: none; }
+  .etapa strong { display: block; margin-bottom: 4px; font-family: 'Grenze Gotisch', Georgia, serif; font-size: 30px; font-weight: 600; line-height: 1.1; color: #f2f0ed; }
+  .descricoes { min-height: 124px; }
+}
+
+.galeria { position: relative; background: #000; }
+.trilho-palco { position: sticky; top: 0; height: var(--vh); overflow: hidden; display: flex; align-items: center; }
+.trilho { display: flex; align-items: flex-end; gap: clamp(28px, 4vw, 72px); padding: 0 clamp(22px, 6vw, 96px); will-change: transform; }
+.trilho-abre { flex: none; width: min(78vw, 500px); align-self: center; }
+.trilho-abre h2 { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 700; font-size: clamp(64px, 8.4vw, 140px); line-height: .85; letter-spacing: -.01em; }
+.trilho-abre p { margin-top: 22px; font-size: 18px; line-height: 1.55; color: #c9c4be; max-width: 30ch; }
+.trilho-abre .violeta { color: #a99bff; }
+.peca { flex: none; display: flex; flex-direction: column; gap: 14px; }
+.peca-img { position: relative; width: min(46vw, calc(var(--vh) * .7 * var(--a))); aspect-ratio: var(--a); overflow: hidden; background: #000; }
+.peca-img img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.peca-img .tinta { -webkit-mask-image: linear-gradient(to bottom, #000 calc(var(--r, -20%) - 9%), transparent calc(var(--r, -20%) + 9%)); mask-image: linear-gradient(to bottom, #000 calc(var(--r, -20%) - 9%), transparent calc(var(--r, -20%) + 9%)); }
+.a1 { --a: .587; } .a2 { --a: .593; } .a3 { --a: .609; } .a4 { --a: .835; } .a5 { --a: 1.029; }
+.peca h3 { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 700; font-size: clamp(30px, 2.6vw, 42px); line-height: 1; }
+.peca p { font-size: 15px; color: #9a958f; }
+.trilho-fim { flex: none; width: 30vw; height: 1px; }
+@media (max-width: 899px) { .peca-img { width: min(84vw, calc(var(--vh) * .6 * var(--a))); } }
+.mt[data-modo="estatico"] .sessao { height: var(--vh); }
+.mt[data-modo="estatico"] .trilho-palco { position: relative; height: auto; padding: 120px 0; }
+.mt[data-modo="estatico"] .trilho { flex-wrap: wrap; transform: none !important; }
+.mt[data-modo="estatico"] .peca-img .tinta { -webkit-mask-image: none; mask-image: none; }
+
+.artistas { padding: clamp(110px, 13vw, 190px) 0 clamp(80px, 10vw, 140px); background: #000; }
+.wrap { width: 100%; max-width: 1360px; margin: 0 auto; padding-left: clamp(22px, 4vw, 56px); padding-right: clamp(22px, 4vw, 56px); }
+.artistas-cab { text-align: center; margin-bottom: clamp(56px, 7vw, 96px); }
+.artistas-cab h2 { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 700; font-size: clamp(64px, 8.4vw, 140px); line-height: .85; }
+.artistas-cab p { margin: 22px auto 0; font-size: 18px; color: #c9c4be; max-width: 34ch; }
+.artistas-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .72fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
+.artista { display: flex; flex-direction: column; gap: 14px; }
+.retrato { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: #0d0d0c; margin-bottom: 10px; }
+.retrato img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; filter: grayscale(1) contrast(1.08); transition: filter .9s ease, transform 1.2s ease; }
+.artista:hover .retrato img, .artista[data-viva="1"] .retrato img { filter: grayscale(0) contrast(1); transform: scale(1.02); }
+.artista-nome { display: flex; align-items: center; gap: 14px; }
+.artista h3 { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 700; font-size: clamp(46px, 4.6vw, 74px); line-height: .9; }
+.artista p { font-size: 18px; color: #c9c4be; }
+.emblema { display: none; flex: none; width: 64px; height: 64px; }
+.caes { position: relative; width: 100%; aspect-ratio: 1; }
+.caes img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; transition: opacity .5s ease, transform .6s ease; }
+.artistas-grid:has(.kaue:hover) .cao-dir, .artistas-grid:has(.pedro:hover) .cao-esq { opacity: .1; }
+.artistas-grid:has(.kaue:hover) .cao-esq, .artistas-grid:has(.pedro:hover) .cao-dir { transform: scale(1.03); }
+@media (max-width: 899px) {
+  .artistas-grid { grid-template-columns: minmax(0, 1fr); gap: 72px; }
+  .caes { display: none; }
+  .emblema { display: block; }
+}
+
+.vez { display: flex; flex-direction: column; align-items: center; gap: 26px; padding: clamp(110px, 13vw, 190px) 22px clamp(110px, 13vw, 180px); border-top: 1px solid #1c1b1a; text-align: center; }
+.vez h2 { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 700; font-size: clamp(64px, 8.4vw, 140px); line-height: .85; }
+.vez-instr { font-size: 18px; line-height: 1.5; color: #c9c4be; max-width: 34ch; text-wrap: balance; }
+.vez-pele { position: relative; width: min(80vw, 640px); aspect-ratio: 1; margin-top: 10px; border-radius: 6px; overflow: hidden; background: #e3c7b8 url(assets/sua-vez-pele.webp) center / cover no-repeat; cursor: crosshair; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; box-shadow: 0 40px 90px -30px rgba(0, 0, 0, .9); }
+.vez-pele img, .vez-pele canvas { position: absolute; left: 7%; top: 7%; width: 86%; height: 86%; display: block; pointer-events: none; }
+.vez-tinta, .vez-verm { mix-blend-mode: multiply; }
+.vez-dica { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 7px 14px; border-radius: 999px; background: rgba(255, 255, 255, .45); color: #2b221d; font-size: 14px; font-weight: 600; white-space: nowrap; pointer-events: none; transition: opacity .4s ease; animation: pulsar 1.6s ease-in-out infinite; }
+@keyframes pulsar { 0%, 100% { opacity: .95; } 50% { opacity: .55; } }
+.vez[data-tocou="1"] .vez-dica { opacity: 0; animation: none; }
+.vez-status { display: flex; align-items: baseline; gap: 10px; color: #9a958f; font-size: 16px; }
+.vez-pct { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 700; font-size: 34px; line-height: 1; color: #f2f0ed; font-variant-numeric: tabular-nums; min-width: 2.4em; text-align: right; }
+.vez-feito { min-height: 1.5em; font-family: 'Grenze Gotisch', Georgia, serif; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; color: #f2f0ed; opacity: 0; transform: translateY(10px); transition: opacity .6s ease, transform .6s ease; }
+.vez[data-feito="1"] .vez-feito { opacity: 1; transform: none; }
+.vez[data-feito="1"] .cta { animation: chamar 1.4s ease-in-out 2; }
+@keyframes chamar { 0%, 100% { box-shadow: 0 0 0 0 rgba(242, 240, 237, 0); } 50% { box-shadow: 0 0 0 14px rgba(242, 240, 237, .14); } }
+.cta { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; min-height: 68px; padding: 18px clamp(28px, 4vw, 48px); border-radius: 2px; background: #f2f0ed; color: #000; font-family: 'Archivo', sans-serif; font-size: clamp(18px, 2vw, 23px); font-weight: 700; line-height: 1.25; text-align: center; text-decoration: none; transition: background-color .2s ease; }
+.cta:hover, .cta:focus-visible { background: #fff; color: #000; animation: zumbido .08s linear infinite; }
+@keyframes zumbido { 0% { transform: translate(0, 0) rotate(0); } 25% { transform: translate(.7px, -.6px) rotate(-.18deg); } 50% { transform: translate(-.6px, .7px) rotate(.14deg); } 75% { transform: translate(.6px, .5px) rotate(-.12deg); } 100% { transform: translate(0, 0) rotate(0); } }
+
+.rodape { border-top: 1px solid #1c1b1a; padding: 36px 0 44px; color: #9a958f; font-size: 15px; }
+.rodape-in { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 20px 48px; }
+.rodape strong { color: #f2f0ed; font-weight: 600; }
+.rodape a { color: #c9c4be; text-decoration: none; }
+.rodape a:hover { color: #f2f0ed; text-decoration: underline; }
+
+@media (prefers-reduced-motion: reduce) {
+  .dica-rolar, .cta:hover, .cta:focus-visible, .vez-dica, .vez[data-feito="1"] .cta { animation: none; }
+  .etapa, .retrato img, .caes img, .tela canvas { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="mt" data-ref="refRaiz">
+<div class="marca" aria-hidden="true">
+  <img decoding="async" fetchpriority="high" src="assets/logo.svg" alt="" width="36" height="36">
+</div>
+
+<main>
+<section class="sessao" aria-label="Uma peça nascendo na pele">
+  <div class="palco">
+    <div class="palco-texto">
+      <div class="topo-sessao">
+        <p class="local">Estúdio privado de tatuagem na Vila Olímpia, São Paulo</p>
+        <h1 class="titulo-sessao">Matilha<span class="sr"> Tattoo</span></h1>
+        <p class="sub-sessao">Black &amp; grey, realismo e fine line com Kaue Cirqueira e Pedro Prado.</p>
+      </div>
+      <div class="painel">
+        <ol class="lista-etapas" aria-hidden="true">
+          <li><span>1</span>Decalque</li>
+          <li><span>2</span>Traço</li>
+          <li><span>3</span>Sombra</li>
+          <li><span>4</span>Cicatrização</li>
+        </ol>
+        <div class="descricoes">
+          <p class="etapa" data-on="1">Role devagar e veja uma peça da Matilha nascer na pele.<span class="dica-rolar" aria-hidden="true"></span></p>
+          <p class="etapa"><strong>1 Decalque</strong>O desenho é transferido para a pele. É o mapa de tudo o que vem depois.</p>
+          <p class="etapa"><strong>2 Traço</strong>A agulha fecha os contornos, linha por linha. A pele reage na hora.</p>
+          <p class="etapa"><strong>3 Sombra</strong>Camada sobre camada: primeiro o preto sólido, depois as diluições, até o cinza mais leve.</p>
+          <p class="etapa"><strong>4 Cicatrização</strong>A vermelhidão vai embora. O que fica é para sempre.</p>
+        </div>
+        <div class="barra" aria-hidden="true"><span class="barra-fill"></span></div>
+        <p class="legenda-final">Mitologia e filigrana barroca. Black &amp; grey, braço.</p>
+      </div>
+    </div>
+    <div class="tela">
+      <img decoding="async" loading="lazy" src="assets/sessao-foto.webp" alt="Tatuagem black and grey no braço: rosto de um deus grego barbado entre ornamentos barrocos, com um olho realista no centro." width="934" height="1961">
+      <canvas aria-hidden="true"></canvas>
+    </div>
+  </div>
+</section>
+
+<section class="galeria" aria-labelledby="titulo-trabalhos">
+  <div class="trilho-palco">
+    <div class="trilho">
+      <div class="trilho-abre">
+        <h2 id="titulo-trabalhos">Trabalhos</h2>
+        <p>Toda peça começa como <span class="violeta">decalque</span>. Continue rolando e veja cada uma ganhar tinta.</p>
+      </div>
+      <figure class="peca">
+        <div class="peca-img a1">
+          <img decoding="async" class="dec" src="assets/decalque-mitologia-filigrana.webp" alt="" loading="lazy">
+          <img decoding="async" class="tinta" src="assets/trabalho-mitologia-filigrana.webp" alt="Tatuagem black and grey no braço: rosto de um deus grego barbado entre ornamentos barrocos, com um olho realista no centro." loading="lazy">
+        </div>
+        <figcaption><h3>Mitologia e filigrana</h3><p>Black &amp; grey, braço</p></figcaption>
+      </figure>
+      <figure class="peca">
+        <div class="peca-img a2">
+          <img decoding="async" class="dec" src="assets/decalque-zeus-marmore.webp" alt="" loading="lazy">
+          <img decoding="async" class="tinta" src="assets/trabalho-zeus-marmore.webp" alt="Tatuagem realista de Zeus como estátua de mármore, com barba e cabelos esculpidos e uma faixa grega ao fundo." loading="lazy">
+        </div>
+        <figcaption><h3>Zeus em mármore</h3><p>Realismo black &amp; grey</p></figcaption>
+      </figure>
+      <figure class="peca">
+        <div class="peca-img a3">
+          <img decoding="async" class="dec" src="assets/decalque-orangotango.webp" alt="" loading="lazy">
+          <img decoding="async" class="tinta" src="assets/trabalho-orangotango.webp" alt="Perna fechada em realismo black and grey com um orangotango pensativo, a mão sobre a boca." loading="lazy">
+        </div>
+        <figcaption><h3>Orangotango</h3><p>Realismo black &amp; grey, perna</p></figcaption>
+      </figure>
+      <figure class="peca">
+        <div class="peca-img a4">
+          <img decoding="async" class="dec" src="assets/decalque-stay-strong.webp" alt="" loading="lazy">
+          <img decoding="async" class="tinta" src="assets/trabalho-stay-strong.webp" alt="Tatuagem na panturrilha: rosto de mulher em realismo com o lettering Stay Strong." loading="lazy">
+        </div>
+        <figcaption><h3>Stay Strong</h3><p>Realismo e lettering, panturrilha</p></figcaption>
+      </figure>
+      <figure class="peca">
+        <div class="peca-img a5">
+          <img decoding="async" class="dec" src="assets/decalque-stay-strong-detalhe.webp" alt="" loading="lazy">
+          <img decoding="async" class="tinta" src="assets/trabalho-stay-strong-detalhe.webp" alt="Detalhe da mesma tatuagem: rosto de mulher envolto por mechas de cabelo, entre as palavras Stay e Strong." loading="lazy">
+        </div>
+        <figcaption><h3>Stay Strong, de perto</h3><p>Realismo e lettering</p></figcaption>
+      </figure>
+      <div class="trilho-fim" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<section class="artistas" aria-labelledby="titulo-matilha">
+  <div class="wrap">
+    <div class="artistas-cab">
+      <h2 id="titulo-matilha">A matilha</h2>
+      <p>Dois dobermanns no logo. Dois tatuadores no estúdio.</p>
+    </div>
+    <div class="artistas-grid">
+      <article class="artista kaue">
+        <div class="retrato">
+          <img decoding="async" src="assets/kaue-cirqueira.webp" alt="Kaue Cirqueira de camiseta preta da Matilha, segurando a máquina de tatuagem." width="1170" height="1330" loading="lazy">
+        </div>
+        <div class="artista-nome">
+          <img decoding="async" loading="lazy" class="emblema" src="assets/cao-esquerda.svg" alt="" width="64" height="64">
+          <h3>Kaue Cirqueira</h3>
+        </div>
+        <p>Black &amp; grey, fine line e realismo.</p>
+      </article>
+      <div class="caes" aria-hidden="true">
+        <img decoding="async" loading="lazy" class="cao-esq" src="assets/cao-esquerda.svg" alt="">
+        <img decoding="async" loading="lazy" class="cao-dir" src="assets/cao-direita.svg" alt="">
+      </div>
+      <article class="artista pedro">
+        <div class="retrato">
+          <img decoding="async" src="assets/pedro-prado.webp" alt="Pedro Prado sorrindo, de camiseta preta da Matilha, com o braço tatuado." width="1170" height="1180" loading="lazy">
+        </div>
+        <div class="artista-nome">
+          <img decoding="async" loading="lazy" class="emblema" src="assets/cao-direita.svg" alt="" width="64" height="64">
+          <h3>Pedro Prado</h3>
+        </div>
+        <p>Black &amp; grey e realismo. From hell.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="vez" aria-labelledby="titulo-vez">
+  <h2 id="titulo-vez">Sua vez</h2>
+  <p class="vez-instr">Passe o dedo ou o mouse na pele e tatue o logo da Matilha. Com o som ligado é outra coisa.</p>
+  <div class="vez-pele" role="img" aria-label="Pele com o decalque do logo da Matilha, dois dobermanns dentro de um círculo, pronta para ser tatuada.">
+    <img decoding="async" loading="lazy" class="vez-dec" src="assets/sua-vez-decalque.png" alt="">
+    <canvas class="vez-verm" width="900" height="900" aria-hidden="true"></canvas>
+    <canvas class="vez-tinta" width="900" height="900" aria-hidden="true"></canvas>
+    <span class="vez-dica" aria-hidden="true">toque e arraste</span>
+  </div>
+  <p class="vez-status" aria-live="polite"><span class="vez-pct">0%</span><span>tatuado</span></p>
+  <p class="vez-feito">Fechou. Agora imagina isso de verdade.</p>
+  <a class="cta" href="https://ig.me/m/matilhatattoo" data-href="linkContato" target="_blank" rel="noopener" data-clique="vibrar">Curtiu? Venha fazer uma sessão com a gente!</a>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape-in">
+    <p><strong>Matilha Tattoo</strong><br>Estúdio privado na Vila Olímpia, São Paulo</p>
+    <p><a href="https://www.instagram.com/matilhatattoo/" data-href="linkInsta" target="_blank" rel="noopener">Instagram <span data-texto="arroba">@matilhatattoo</span></a></p>
+    <p>© 2026 Matilha Tattoo</p>
+  </div>
+</footer>
+</div>
+
+<script>
+/* ============================================================
+   CONFIGURAÇÃO: troque aqui o Instagram e, se quiser, o WhatsApp.
+   WhatsApp com DDD, só números (ex.: '11912345678').
+   Com WhatsApp preenchido, o botão abre o WhatsApp em vez do Direct.
+   ============================================================ */
+var CONFIG = {
+  instagram: 'matilhatattoo',
+  whatsapp: ''
+};
+</script>
+<script src="assets/texturas.js"></script>
+<script>
+/* Base mínima para o componente da página. */
+class DCLogic {
+  constructor(props) { this.props = props || {}; this.state = {}; }
+  setState() {}
+  forceUpdate() {}
+}
+
+class Component extends DCLogic {
+  constructor(...args) {
+    super(...args);
+    this.raiz = null;
+    this.el = null;
+    this.motor = null;
+    this.raf = 0;
+    this.desmontado = false;
+    this.ultimaEtapa = -1;
+    this.distancia = 0;
+    this.refRaiz = (no) => { this.raiz = no; };
+    this.agendar = () => {
+      if (this.raf) return;
+      this.raf = requestAnimationFrame(() => { this.raf = 0; this.quadro(); });
+    };
+    this.aoRedimensionar = () => { this.medir(); this.agendar(); };
+    this.vibrar = () => {
+      try { if (navigator.vibrate) navigator.vibrate([40, 30, 40, 30, 80]); } catch (e) {}
+    };
+  }
+
+  componentDidMount() {
+    var r = this.raiz;
+    if (!r) return;
+    var q = (s) => r.querySelector(s);
+    var qa = (s) => Array.prototype.slice.call(r.querySelectorAll(s));
+    this.el = {
+      sessao: q('.sessao'), palcoTexto: q('.palco-texto'), titulo: q('.titulo-sessao'),
+      itens: qa('.lista-etapas li'), etapas: qa('.etapa'), barra: q('.barra-fill'), legenda: q('.legenda-final'),
+      tela: q('.tela'), canvas: q('.tela canvas'),
+      galeria: q('.galeria'), trilho: q('.trilho'), pecas: qa('.peca-img'),
+      artistas: qa('.artista')
+    };
+    var alturaTela = (window.screen && window.screen.height) || 900;
+    this.estatico = window.innerHeight > Math.max(1500, alturaTela * 1.5);
+    if (this.estatico) r.setAttribute('data-modo', 'estatico');
+    this.inicio = performance.now();
+    this.reduzido = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    this.medir();
+    window.addEventListener('scroll', this.agendar, { passive: true, capture: true });
+    window.addEventListener('resize', this.aoRedimensionar);
+    this.agendar();
+    this.iniciarMotor();
+    this.iniciarVez();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (!this.desmontado) this.aoRedimensionar(); });
+    setTimeout(this.aoRedimensionar, 1200);
+  }
+
+  componentDidUpdate() {
+    this.ultimaEtapa = -1;
+    this.agendar();
+  }
+
+  componentWillUnmount() {
+    this.desmontado = true;
+    window.removeEventListener('scroll', this.agendar, { capture: true });
+    window.removeEventListener('resize', this.aoRedimensionar);
+    if (this.raf) cancelAnimationFrame(this.raf);
+    var v = this.vez;
+    if (v && v.caixa) {
+      v.caixa.removeEventListener('pointerdown', this.vezDown);
+      v.caixa.removeEventListener('pointermove', this.vezMove);
+      v.caixa.removeEventListener('pointerup', this.vezUp);
+      v.caixa.removeEventListener('pointercancel', this.vezUp);
+      v.caixa.removeEventListener('lostpointercapture', this.vezUp);
+    }
+    try { if (navigator.vibrate) navigator.vibrate(0); } catch (e) {}
+    try { if (this.ac) this.ac.close(); } catch (e) {}
+    if (this.motor && this.motor.gl) {
+      var ext = this.motor.gl.getExtension('WEBGL_lose_context');
+      if (ext) ext.loseContext();
+    }
+  }
+
+  medir() {
+    var e = this.el;
+    if (!e) return;
+    if (this.estatico) { e.galeria.style.height = ''; this.distancia = 0; return; }
+    var vw = window.innerWidth, vh = window.innerHeight;
+    this.distancia = Math.max(0, e.trilho.scrollWidth - vw);
+    e.galeria.style.height = Math.round(this.distancia * 1.15 + vh) + 'px';
+  }
+
+  faixa(a, b, x) { return Math.max(0, Math.min(1, (x - a) / (b - a))); }
+
+  quadro() {
+    var e = this.el;
+    if (!e || this.desmontado) return;
+    var vh = window.innerHeight, vw = window.innerWidth;
+
+    // sessão
+    var p = 1;
+    if (this.estatico) {
+      var ciclo = (performance.now() - (this.inicio || 0)) / 1000 % 16;
+      p = Math.min(1, ciclo / 13);
+      if (!this.reduzido) this.agendar();
+      else p = 1;
+    } else {
+      var rs = e.sessao.getBoundingClientRect();
+      var total = rs.height - vh;
+      p = total > 0 ? Math.max(0, Math.min(1, -rs.top / total)) : 0;
+    }
+    if (this.motor) { this.motor.progresso(p); this.motor.desenhar(performance.now()); }
+    var peso = 200 + 700 * this.faixa(0.03, 0.88, p);
+    e.titulo.style.fontWeight = String(Math.round(peso));
+    e.palcoTexto.style.setProperty('--fade', (1 - this.faixa(0.02, 0.1, p)).toFixed(3));
+    e.barra.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    var etapa = p < 0.03 ? 0 : p < 0.22 ? 1 : p < 0.5 ? 2 : p < 0.88 ? 3 : 4;
+    if (etapa !== this.ultimaEtapa) {
+      this.ultimaEtapa = etapa;
+      e.etapas.forEach((no, i) => no.setAttribute('data-on', i === etapa ? '1' : '0'));
+      e.itens.forEach((no, i) => {
+        no.setAttribute('data-on', i + 1 === etapa ? '1' : '0');
+        no.setAttribute('data-feito', i + 1 < etapa ? '1' : '0');
+      });
+    }
+    e.legenda.setAttribute('data-on', p > 0.97 ? '1' : '0');
+
+    // galeria
+    if (!this.estatico) {
+      var rg = e.galeria.getBoundingClientRect();
+      var curso = rg.height - vh;
+      var g = curso > 0 ? Math.max(0, Math.min(1, -rg.top / curso)) : 0;
+      e.trilho.style.transform = 'translate3d(' + (-this.faixa(0.05, 1, g) * this.distancia).toFixed(1) + 'px,0,0)';
+      e.pecas.forEach((no) => {
+        var rc = no.getBoundingClientRect();
+        var d = (rc.left + rc.width / 2 - vw / 2) / vw;
+        var rev = Math.max(0, Math.min(1, (0.62 - d) / 0.62));
+        no.style.setProperty('--r', (rev * 132 - 16).toFixed(1) + '%');
+      });
+    }
+
+    // artistas no celular: cor quando o retrato chega ao centro
+    e.artistas.forEach((no) => {
+      var ra = no.getBoundingClientRect();
+      var centro = ra.top + ra.height * 0.4;
+      no.setAttribute('data-viva', (vw < 900 && centro > vh * 0.15 && centro < vh * 0.75) ? '1' : '0');
+    });
+  }
+
+  carregar(url) {
+    var embutida = window.TEXTURAS && window.TEXTURAS[url];
+    if (embutida) {
+      return new Promise((ok, falha) => {
+        var im = new Image();
+        im.onload = () => ok(im);
+        im.onerror = falha;
+        im.src = embutida;
+      });
+    }
+    var viaImg = (blob) => new Promise((ok, falha) => {
+      var im = new Image();
+      im.onload = () => ok(im);
+      im.onerror = falha;
+      im.src = URL.createObjectURL(blob);
+    });
+    return fetch(url).then((resp) => {
+      if (!resp.ok) throw new Error('falha ao carregar');
+      return resp.blob();
+    }).then((blob) => (window.createImageBitmap ? createImageBitmap(blob).catch(() => viaImg(blob)) : viaImg(blob)));
+  }
+
+  iniciarMotor() {
+    var e = this.el;
+    var falhou = () => { if (e && e.tela) e.tela.setAttribute('data-gl', 'falhou'); };
+    Promise.all([
+      this.carregar('assets/sessao-foto.webp'),
+      this.carregar('assets/sessao-mapa.webp')
+    ]).then((fontes) => {
+      if (this.desmontado) return;
+      var motor = this.criarSessao(e.canvas, { foto: fontes[0], mapa: fontes[1], pele: [0.89, 0.78, 0.72], foco: [0.47, 0.52] });
+      if (!motor) { falhou(); return; }
+      this.motor = motor;
+      e.canvas.addEventListener('webglcontextlost', (ev) => { ev.preventDefault(); this.motor = null; falhou(); });
+      this.agendar();
+      requestAnimationFrame(() => { if (e.tela) e.tela.setAttribute('data-gl', 'ok'); });
+    }).catch(falhou);
+  }
+
+  criarSessao(canvas, opts) {
+    var gl = null;
+    try { gl = canvas.getContext('webgl', { antialias: false, alpha: false, preserveDrawingBuffer: false }); } catch (err) { gl = null; }
+    if (!gl) return null;
+    var VS = 'attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}';
+    var FS = [
+      'precision highp float;',
+      'varying vec2 v;',
+      'uniform sampler2D uFoto, uMapa;',
+      'uniform vec2 uRes, uTam, uFoco;',
+      'uniform float uP, uT;',
+      'uniform vec3 uPele;',
+      'float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
+      'float n(vec2 p){vec2 i=floor(p),f=fract(p);vec2 u=f*f*(3.-2.*f);',
+      ' return mix(mix(h(i),h(i+vec2(1.,0.)),u.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),u.x),u.y);}',
+      'float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<5;i++){s+=a*n(p);p=p*2.03+17.1;a*=.5;}return s;}',
+      'float faixa(float a,float b,float x){return clamp((x-a)/(b-a),0.,1.);}',
+      'void main(){',
+      ' float ca=uRes.x/uRes.y, ia=uTam.x/uTam.y;',
+      ' vec2 s=ca>ia?vec2(1.,ia/ca):vec2(ca/ia,1.);',
+      ' vec2 c=clamp(uFoco,s*.5,1.-s*.5);',
+      ' vec2 t=(vec2(v.x,1.-v.y)-.5)*s+c;',
+      ' vec2 px=1./uTam;',
+      ' vec3 foto=texture2D(uFoto,t).rgb;',
+      ' vec3 m=texture2D(uMapa,t).rgb;',
+      ' float st=m.r*.4+(texture2D(uMapa,t+vec2(px.x*1.5,0.)).r+texture2D(uMapa,t-vec2(px.x*1.5,0.)).r+texture2D(uMapa,t+vec2(0.,px.y*1.5)).r+texture2D(uMapa,t-vec2(0.,px.y*1.5)).r)*.15;',
+      ' float ln=m.g, tinta=m.b;',
+      ' float P=uP;',
+      ' float eDec=faixa(.03,.22,P);',
+      ' float eTra=faixa(.22,.46,P);',
+      ' float eSai=faixa(.38,.58,P);',
+      ' float eSom=faixa(.48,.88,P);',
+      ' float eCic=faixa(.88,.995,P);',
+      ' float poro=fbm(t*uTam*.045);',
+      ' float poroFino=n(t*uTam*.35);',
+      ' float luzCil=.84+.16*sin(3.14159*clamp(t.x-.02,0.,1.));',
+      ' vec3 pele=uPele*luzCil*(.93+.07*poro)*(.985+.03*poroFino);',
+      ' vec3 col=pele;',
+      ' float frente=(t.y*.85+t.x*.15)+(fbm(t*7.)-.5)*.22;',
+      ' float mDec=smoothstep(frente-.06,frente+.02,eDec*1.25-.06);',
+      ' float aDec=st*mDec*(1.-eSai*.92);',
+      ' vec3 violeta=vec3(.30,.22,.62);',
+      ' col=mix(col,col*violeta*1.35,aDec*.9);',
+      ' float ordem=fbm(t*5.3+3.7);',
+      ' float mTra=smoothstep(ordem-.04,ordem+.01,eTra*1.15-.08);',
+      ' float aTra=ln*mTra;',
+      ' col=mix(col,vec3(.035,.03,.03),aTra*.92);',
+      ' float lim=1.-eSom*1.22;',
+      ' float jit=(fbm(t*9.+11.)-.5)*.10;',
+      ' float w=smoothstep(lim,lim+.16,tinta+jit);',
+      ' w=max(w,smoothstep(.985,1.,eSom));',
+      ' col=mix(col,foto,w);',
+      ' float tintaB=(texture2D(uMapa,t+px*6.).b+texture2D(uMapa,t-px*6.).b+texture2D(uMapa,t+vec2(px.x,-px.y)*6.).b+texture2D(uMapa,t+vec2(-px.x,px.y)*6.).b)*.25;',
+      ' float lnB=(texture2D(uMapa,t+px*5.).g+texture2D(uMapa,t-px*5.).g+texture2D(uMapa,t+vec2(px.x,-px.y)*5.).g+texture2D(uMapa,t+vec2(-px.x,px.y)*5.).g+texture2D(uMapa,t+vec2(px.x*7.,0.)).g+texture2D(uMapa,t-vec2(px.x*7.,0.)).g)/6.;',
+      ' float halo=clamp(lnB*2.2,0.,1.)*mTra;',
+      ' float fresco=(1.-eCic)*smoothstep(0.,.2,eTra);',
+      ' float verm=clamp(halo*(1.-w)+tintaB*w*1.4,0.,1.)*fresco;',
+      ' col=mix(col,col*vec3(1.12,.78,.76),verm*.6);',
+      ' col+=(h(gl_FragCoord.xy+fract(uT)*91.)-.5)*.035;',
+      ' gl_FragColor=vec4(col,1.);',
+      '}'
+    ].join('\n');
+    var compilar = (tipo, src) => {
+      var s = gl.createShader(tipo);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s) || 'shader');
+      return s;
+    };
+    try {
+      var prog = gl.createProgram();
+      gl.attachShader(prog, compilar(gl.VERTEX_SHADER, VS));
+      gl.attachShader(prog, compilar(gl.FRAGMENT_SHADER, FS));
+      gl.linkProgram(prog);
+      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return null;
+      gl.useProgram(prog);
+      var buf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+      var loc = gl.getAttribLocation(prog, 'a');
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      var U = {};
+      ['uFoto', 'uMapa', 'uRes', 'uTam', 'uFoco', 'uP', 'uT', 'uPele'].forEach((k) => { U[k] = gl.getUniformLocation(prog, k); });
+      var textura = (unidade, fonte) => {
+        var tx = gl.createTexture();
+        gl.activeTexture(gl.TEXTURE0 + unidade);
+        gl.bindTexture(gl.TEXTURE_2D, tx);
+        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, fonte);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      };
+      textura(0, opts.foto);
+      textura(1, opts.mapa);
+      gl.uniform1i(U.uFoto, 0);
+      gl.uniform1i(U.uMapa, 1);
+      gl.uniform2f(U.uTam, opts.foto.width || opts.foto.naturalWidth, opts.foto.height || opts.foto.naturalHeight);
+      gl.uniform2f(U.uFoco, opts.foco[0], opts.foco[1]);
+      gl.uniform3f(U.uPele, opts.pele[0], opts.pele[1], opts.pele[2]);
+    } catch (err) {
+      return null;
+    }
+    var estado = { p: 0 };
+    var toque = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+    return {
+      gl: gl,
+      progresso: (p) => { estado.p = p; },
+      desenhar: (tempo) => {
+        var dpr = Math.min(window.devicePixelRatio || 1, toque ? 1.5 : 2);
+        var w = Math.max(1, Math.round(canvas.clientWidth * dpr));
+        var hh = Math.max(1, Math.round(canvas.clientHeight * dpr));
+        if (canvas.width !== w || canvas.height !== hh) { canvas.width = w; canvas.height = hh; }
+        gl.viewport(0, 0, w, hh);
+        gl.uniform2f(U.uRes, w, hh);
+        gl.uniform1f(U.uP, estado.p);
+        gl.uniform1f(U.uT, (tempo || 0) / 1000);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+    };
+  }
+
+  iniciarVez() {
+    var r = this.raiz;
+    var caixa = r.querySelector('.vez-pele');
+    if (!caixa) return;
+    var S = 900;
+    var v = this.vez = {
+      raiz: r.querySelector('.vez'), caixa: caixa,
+      tinta: r.querySelector('.vez-tinta'), verm: r.querySelector('.vez-verm'), pct: r.querySelector('.vez-pct'),
+      S: S, raio: S * 0.1, limiar: 0.5, img: null, total: 0, ultimo: null,
+      desenhando: false, pronto: false, feito: false, fechando: 0, sujo: false,
+      ultimoTraco: 0, ultimaMedida: 0, rodando: false
+    };
+    var novo = (w, h) => { var c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
+    v.mascara = novo(S, S);
+    v.medidor = novo(80, 80);
+    v.carimbo = novo(128, 128);
+    var cc = v.carimbo.getContext('2d');
+    var dados = cc.createImageData(128, 128);
+    for (var y = 0; y < 128; y++) {
+      for (var x = 0; x < 128; x++) {
+        var dx = (x - 63.5) / 64, dy = (y - 63.5) / 64, d = Math.sqrt(dx * dx + dy * dy);
+        var a = Math.max(0, 1 - d);
+        a = a * a * (3 - 2 * a) * (0.55 + 0.45 * Math.random());
+        dados.data[(y * 128 + x) * 4 + 3] = Math.round(a * 255);
+      }
+    }
+    cc.putImageData(dados, 0, 0);
+    v.carimboVerm = novo(128, 128);
+    var vc = v.carimboVerm.getContext('2d');
+    var gr = vc.createRadialGradient(64, 64, 0, 64, 64, 64);
+    gr.addColorStop(0, 'rgba(214, 70, 62, 1)');
+    gr.addColorStop(0.55, 'rgba(214, 82, 72, .5)');
+    gr.addColorStop(1, 'rgba(214, 90, 80, 0)');
+    vc.fillStyle = gr;
+    vc.fillRect(0, 0, 128, 128);
+    v.ctxM = v.mascara.getContext('2d');
+    v.ctxT = v.tinta.getContext('2d');
+    v.ctxV = v.verm.getContext('2d');
+    v.ctxMed = v.medidor.getContext('2d', { willReadFrequently: true });
+
+    this.carregar('assets/sua-vez-tinta.png').then((fonte) => {
+      if (this.desmontado) return;
+      v.img = fonte;
+      v.ctxMed.clearRect(0, 0, 80, 80);
+      v.ctxMed.drawImage(fonte, 0, 0, 80, 80);
+      v.total = this.contar();
+      v.pronto = true;
+      if (this.estatico) this.fecharVez(true);
+    }).catch(() => {});
+
+    var pos = (e) => {
+      var rc = v.tinta.getBoundingClientRect();
+      return { x: (e.clientX - rc.left) / rc.width * S, y: (e.clientY - rc.top) / rc.height * S, t: e.timeStamp || performance.now() };
+    };
+    this.vezDown = (e) => {
+      if (!v.pronto || v.feito) return;
+      e.preventDefault();
+      try { caixa.setPointerCapture(e.pointerId); } catch (err) {}
+      v.desenhando = true;
+      v.ultimoTraco = performance.now();
+      v.raiz.setAttribute('data-tocou', '1');
+      var p = pos(e);
+      v.ultimo = p;
+      this.carimbar(p.x, p.y);
+      this.somLigar();
+      try { if (navigator.vibrate) { var pad = []; for (var i = 0; i < 300; i++) pad.push(24, 9); navigator.vibrate(pad); } } catch (err) {}
+      this.vezLoop();
+    };
+    this.vezMove = (e) => {
+      if (!v.desenhando) return;
+      e.preventDefault();
+      var lista = (e.getCoalescedEvents && e.getCoalescedEvents()) || [];
+      if (!lista.length) lista = [e];
+      for (var i = 0; i < lista.length; i++) {
+        var p = pos(lista[i]);
+        this.traco(v.ultimo, p);
+        var dt = Math.max(1, p.t - v.ultimo.t);
+        this.somVelocidade(Math.hypot(p.x - v.ultimo.x, p.y - v.ultimo.y) / dt);
+        v.ultimo = p;
+      }
+      v.ultimoTraco = performance.now();
+    };
+    this.vezUp = () => {
+      if (!v.desenhando) return;
+      v.desenhando = false;
+      v.ultimoTraco = performance.now();
+      this.somDesligar();
+      try { if (navigator.vibrate) navigator.vibrate(0); } catch (err) {}
+      this.medirVez();
+    };
+    caixa.addEventListener('pointerdown', this.vezDown);
+    caixa.addEventListener('pointermove', this.vezMove);
+    caixa.addEventListener('pointerup', this.vezUp);
+    caixa.addEventListener('pointercancel', this.vezUp);
+    caixa.addEventListener('lostpointercapture', this.vezUp);
+  }
+
+  carimbar(x, y) {
+    var v = this.vez;
+    var r = v.raio * (0.9 + Math.random() * 0.2);
+    v.ctxM.globalAlpha = 0.34;
+    v.ctxM.drawImage(v.carimbo, x - r, y - r, r * 2, r * 2);
+    var rv = v.raio * 1.45;
+    v.ctxV.globalAlpha = 0.06;
+    v.ctxV.drawImage(v.carimboVerm, x - rv, y - rv, rv * 2, rv * 2);
+    v.ctxV.globalAlpha = 1;
+    v.sujo = true;
+  }
+
+  traco(a, b) {
+    var v = this.vez;
+    var d = Math.hypot(b.x - a.x, b.y - a.y);
+    var n = Math.max(1, Math.ceil(d / (v.raio * 0.32)));
+    for (var i = 1; i <= n; i++) {
+      var t = i / n;
+      this.carimbar(a.x + (b.x - a.x) * t, a.y + (b.y - a.y) * t);
+    }
+  }
+
+  contar() {
+    var d = this.vez.ctxMed.getImageData(0, 0, 80, 80).data, n = 0;
+    for (var i = 3; i < d.length; i += 4) if (d[i] > 110) n++;
+    return n;
+  }
+
+  medirVez() {
+    var v = this.vez;
+    if (!v || !v.pronto || !v.total || v.feito) return;
+    v.ctxMed.clearRect(0, 0, 80, 80);
+    v.ctxMed.drawImage(v.tinta, 0, 0, 80, 80);
+    var f = Math.min(1, this.contar() / v.total / v.limiar);
+    v.pct.textContent = Math.round(f * 100) + '%';
+    if (f >= 1) this.fecharVez(false);
+  }
+
+  fecharVez(imediato) {
+    var v = this.vez;
+    if (!v || v.feito || !v.img) return;
+    v.feito = true;
+    v.pct.textContent = '100%';
+    v.raiz.setAttribute('data-tocou', '1');
+    v.raiz.setAttribute('data-feito', '1');
+    if (imediato) {
+      v.ctxM.globalAlpha = 1;
+      v.ctxM.drawImage(v.img, 0, 0, v.S, v.S);
+      v.sujo = true;
+      v.ultimoTraco = performance.now() - 6000;
+    } else {
+      v.desenhando = false;
+      v.fechando = performance.now();
+      this.somDesligar();
+      try { if (navigator.vibrate) navigator.vibrate([30, 70, 30]); } catch (err) {}
+    }
+    this.vezLoop();
+  }
+
+  vezLoop() {
+    var v = this.vez;
+    if (!v || v.rodando) return;
+    v.rodando = true;
+    var passo = () => {
+      if (this.desmontado) return;
+      var agora = performance.now();
+      if (v.fechando) {
+        v.ctxM.globalAlpha = 0.16;
+        v.ctxM.drawImage(v.img, 0, 0, v.S, v.S);
+        if (agora - v.fechando > 1100) { v.ctxM.globalAlpha = 1; v.ctxM.drawImage(v.img, 0, 0, v.S, v.S); v.fechando = 0; }
+        v.sujo = true;
+      }
+      if (v.sujo && v.img) {
+        var t = v.ctxT;
+        t.globalAlpha = 1;
+        t.globalCompositeOperation = 'source-over';
+        t.clearRect(0, 0, v.S, v.S);
+        t.drawImage(v.mascara, 0, 0);
+        t.globalCompositeOperation = 'source-in';
+        t.drawImage(v.img, 0, 0, v.S, v.S);
+        t.globalCompositeOperation = 'source-over';
+        v.sujo = false;
+      }
+      var parado = agora - v.ultimoTraco;
+      var c = v.ctxV;
+      c.globalAlpha = 1;
+      c.globalCompositeOperation = 'destination-out';
+      c.fillStyle = 'rgba(0, 0, 0, ' + (v.desenhando ? 0.012 : 0.03) + ')';
+      c.fillRect(0, 0, v.S, v.S);
+      c.globalCompositeOperation = 'source-over';
+      if (!v.desenhando && parado > 5000) c.clearRect(0, 0, v.S, v.S);
+      if (agora - v.ultimaMedida > 220) { v.ultimaMedida = agora; this.medirVez(); }
+      if (v.desenhando || v.fechando || parado < 5200) requestAnimationFrame(passo);
+      else v.rodando = false;
+    };
+    requestAnimationFrame(passo);
+  }
+
+  somLigar() {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    try {
+      if (!this.ac) {
+        var ac = this.ac = new AC();
+        var saida = ac.createGain(); saida.gain.value = 0; saida.connect(ac.destination);
+        var lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 3800; lp.connect(saida);
+        var pico = ac.createBiquadFilter(); pico.type = 'peaking'; pico.frequency.value = 1150; pico.Q.value = 1.2; pico.gain.value = 9; pico.connect(lp);
+        var trem = ac.createGain(); trem.gain.value = 0.7; trem.connect(pico);
+        var o1 = ac.createOscillator(); o1.type = 'sawtooth'; o1.frequency.value = 126; o1.connect(trem);
+        var g2 = ac.createGain(); g2.gain.value = 0.4; g2.connect(trem);
+        var o2 = ac.createOscillator(); o2.type = 'square'; o2.frequency.value = 63; o2.connect(g2);
+        var lfo = ac.createOscillator(); lfo.frequency.value = 33;
+        var lg = ac.createGain(); lg.gain.value = 0.3; lfo.connect(lg); lg.connect(trem.gain);
+        o1.start(); o2.start(); lfo.start();
+        this.som = { saida: saida, o1: o1, o2: o2 };
+      }
+      if (this.ac.state === 'suspended') this.ac.resume();
+      var t = this.ac.currentTime;
+      this.som.saida.gain.cancelScheduledValues(t);
+      this.som.saida.gain.setTargetAtTime(0.08, t, 0.012);
+    } catch (e) {}
+  }
+
+  somVelocidade(vel) {
+    if (!this.som) return;
+    var t = this.ac.currentTime, f = 120 + Math.min(vel, 3) * 10;
+    this.som.o1.frequency.setTargetAtTime(f, t, 0.04);
+    this.som.o2.frequency.setTargetAtTime(f / 2, t, 0.04);
+  }
+
+  somDesligar() {
+    if (!this.som) return;
+    var t = this.ac.currentTime;
+    this.som.saida.gain.cancelScheduledValues(t);
+    this.som.saida.gain.setTargetAtTime(0, t, 0.035);
+  }
+
+  renderVals() {
+    var ig = String(this.props.instagram ?? 'matilhatattoo').replace(/^@/, '').trim() || 'matilhatattoo';
+    var num = String(this.props.whatsapp ?? '').replace(/\D/g, '');
+    if (num.length === 10 || num.length === 11) num = '55' + num;
+    var temWhats = num.length >= 12;
+    var linkWhats = 'https://wa.me/' + num + '?text=' + encodeURIComponent('Olá, Matilha! Vi o site e quero fazer uma sessão.');
+    return {
+      refRaiz: this.refRaiz,
+      vibrar: this.vibrar,
+      linkContato: temWhats ? linkWhats : 'https://ig.me/m/' + ig,
+      linkInsta: 'https://www.instagram.com/' + ig + '/',
+      arroba: '@' + ig
+    };
+  }
+}
+
+(function () {
+  var pagina = new Component(CONFIG);
+  var v = pagina.renderVals();
+  document.querySelectorAll('[data-ref]').forEach(function (el) { v[el.getAttribute('data-ref')](el); });
+  document.querySelectorAll('[data-clique]').forEach(function (el) { el.addEventListener('click', v[el.getAttribute('data-clique')]); });
+  document.querySelectorAll('[data-href]').forEach(function (el) { el.setAttribute('href', v[el.getAttribute('data-href')]); });
+  document.querySelectorAll('[data-texto]').forEach(function (el) { el.textContent = v[el.getAttribute('data-texto')]; });
+  pagina.componentDidMount();
+})();
+</script>
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Village Artesanal Burguer · Cerqueira César</title>
+<meta name="description" content="Hambúrguer artesanal em Cerqueira César, SP. Monte seu pedido no cardápio e envie direto pelo WhatsApp. Todos os dias, das 18h às 23h.">
+<meta property="og:title" content="Village Artesanal Burguer">
+<meta property="og:description" content="Hambúrguer artesanal em Cerqueira César. Peça pelo WhatsApp, das 18h às 23h.">
+<meta property="og:image" content="img/hero.webp">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#F2B230">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mostarda:#F2B230; --brasa:#24140D; --ketchup:#C7361E; --papel:#FFF7E6; --pao:#F7DFA8; --cinza:#6B5A4E;
+  --display:'Anton',Impact,'Arial Narrow',sans-serif; --texto:'Work Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font:400 16px/1.55 var(--texto);color:var(--brasa);background:var(--papel);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ketchup);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* topo */
+.topo{background:var(--mostarda);border-bottom:3px solid var(--brasa)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 22px/1 var(--display);letter-spacing:.02em}
+.marca img{width:42px;height:42px;border-radius:50%;border:2px solid var(--brasa)}
+.status{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}
+.status i{width:10px;height:10px;border-radius:50%;background:#8a8a8a;box-shadow:0 0 0 3px rgba(36,20,13,.12)}
+.status.aberto i{background:#1f9d4c;animation:pulsa 1.8s infinite}
+@keyframes pulsa{50%{box-shadow:0 0 0 7px rgba(31,157,76,0)}}
+
+/* hero */
+.hero{background:var(--mostarda);overflow:hidden;border-bottom:3px solid var(--brasa)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:48px;padding:56px 0 0}
+.hero h1{font:400 clamp(60px,8.2vw,118px)/.9 var(--display);letter-spacing:-.01em;text-transform:uppercase}
+.hero h1 span{white-space:nowrap}
+.hero p{max-width:34ch;font-size:19px;margin:22px 0 26px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:44px}
+.btn{display:inline-flex;align-items:center;gap:10px;border:3px solid var(--brasa);background:var(--brasa);color:var(--mostarda);font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.claro{background:transparent;color:var(--brasa)}
+.foto{position:relative}
+.foto img{width:100%;height:auto;aspect-ratio:529/393;object-fit:cover;border:3px solid var(--brasa);border-bottom:0;border-radius:28px 28px 0 0}
+.selo{position:absolute;top:-40px;right:-20px;width:128px;height:128px;border-radius:50%;background:var(--ketchup);color:var(--papel);display:grid;place-items:center;text-align:center;font:400 18px/1 var(--display);transform:rotate(10deg);border:3px solid var(--brasa)}
+.selo b{display:block;font-size:30px}
+
+/* faixa */
+.faixa{background:var(--brasa);color:var(--pao);font:400 22px/1 var(--display);letter-spacing:.04em;white-space:nowrap;overflow:hidden;padding:14px 0}
+.faixa div{display:inline-block;animation:corre 38s linear infinite}
+.faixa span{margin:0 22px;color:var(--mostarda)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* cardápio */
+.cardapio{padding:64px 0 120px}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.cab h2{font:400 clamp(44px,6vw,72px)/.95 var(--display);text-transform:uppercase}
+.cab p{color:var(--cinza);max-width:42ch}
+.abas{position:sticky;top:0;z-index:20;background:var(--papel);border-bottom:2px solid var(--brasa);padding:12px 0;margin-bottom:28px}
+.abas .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.abas .wrap::-webkit-scrollbar{display:none}
+.abas a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:9px 16px;border-radius:999px;border:2px solid var(--brasa)}
+.abas a.ativo{background:var(--brasa);color:var(--mostarda)}
+.grupo{margin-bottom:56px}
+.grupo h3{font:400 36px/1 var(--display);text-transform:uppercase;display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+.grupo h3 small{font:500 14px var(--texto);color:var(--cinza);text-transform:none}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.item{display:grid;grid-template-columns:108px 1fr;gap:16px;padding:12px;background:#fff;border:2px solid var(--brasa);border-radius:18px;position:relative}
+.item img{width:108px;height:108px;object-fit:cover;border-radius:12px;background:var(--pao)}
+.item h4{font-size:17px;line-height:1.25;font-weight:700;margin-bottom:4px;padding-right:6px}
+.item p{font-size:14px;color:var(--cinza);line-height:1.45}
+.item .pe{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.preco{font:400 24px/1 var(--display);letter-spacing:.02em}
+.add{border:2px solid var(--brasa);background:var(--mostarda);color:var(--brasa);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;transition:background .15s}
+.add:hover{background:var(--pao)}
+.qtd{display:none;align-items:center;gap:10px;font-weight:700}
+.qtd button{width:32px;height:32px;border-radius:50%;border:2px solid var(--brasa);background:#fff;font-weight:700}
+.item.tem .add{display:none}.item.tem .qtd{display:flex}
+.item.tem{box-shadow:6px 6px 0 var(--mostarda)}
+.tag{position:absolute;top:-10px;left:14px;background:var(--ketchup);color:#fff;font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px}
+.item.destaque{grid-column:1/-1;grid-template-columns:minmax(160px,260px) 1fr;background:var(--brasa);color:var(--papel)}
+.item.destaque img{width:100%;height:100%;min-height:180px}
+.item.destaque h4{font:400 40px/1 var(--display);text-transform:uppercase}
+.item.destaque p{color:var(--pao);font-size:16px;max-width:52ch}
+.item.destaque .preco{font-size:36px;color:var(--mostarda)}
+.item.destaque .qtd button{background:var(--papel)}
+
+/* sacola */
+.sacola{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:50;width:min(560px,100% - 24px);background:var(--brasa);color:var(--papel);border-radius:22px;padding:14px 14px 14px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 18px 40px rgba(36,20,13,.35);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility 0s .3s}
+.sacola.on{transform:translate(-50%,0);visibility:visible;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.sacola b{color:var(--mostarda);font:400 26px/1 var(--display);letter-spacing:.02em}
+.sacola small{display:block;color:var(--pao);font-size:13px}
+.sacola .btn{background:#1f9d4c;border-color:#1f9d4c;color:#fff;padding:12px 18px}
+
+/* local */
+.local{background:var(--brasa);color:var(--papel);padding:72px 0}
+.local .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.local h2{grid-column:1/-1;font:400 clamp(40px,6vw,64px)/1 var(--display);color:var(--mostarda);text-transform:uppercase}
+.local h3{font-size:14px;font-weight:600;color:var(--pao);margin-bottom:6px}
+.local p{font-size:18px}
+.local a{color:var(--mostarda)}
+footer{background:var(--brasa);color:#a8968a;font-size:14px;padding:22px 0 90px;border-top:1px solid rgba(255,255,255,.1)}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:28px}
+  .acoes{padding-bottom:8px}
+  .selo{width:100px;height:100px;font-size:15px}.selo b{font-size:24px}
+  .local .wrap{grid-template-columns:1fr}
+  .lista{grid-template-columns:1fr}
+  .item{grid-template-columns:92px 1fr}.item img{width:92px;height:92px}
+  .item.destaque{grid-template-columns:1fr}.item.destaque img{aspect-ratio:16/10;height:auto}
+  .status span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#"><img decoding="async" fetchpriority="high" src="img/logo.webp" alt="" width="42" height="42">Village Burguer</a>
+    <div class="status" id="status" aria-live="polite"><i></i><span id="statusTxt">Todos os dias, 18h–23h</span></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Artesanal<br><span>de verdade.</span></h1>
+      <p>Pão brioche, carne no ponto e molho da casa, em Cerqueira César. Escolha no cardápio e o pedido vai pronto para o nosso WhatsApp.</p>
+      <div class="acoes">
+        <a class="btn" href="#cardapio">Ver o cardápio</a>
+        <a class="btn claro" href="#onde">Como chegar</a>
+      </div>
+    </div>
+    <div class="foto">
+      <img decoding="async" loading="lazy" src="img/hero.webp" alt="The Village: pão brioche, duas carnes, cheddar, bacon e cebola caramelizada" width="529" height="393" fetchpriority="high">
+      <div class="selo"><div>The<br>Village<b>R$ 46,90</b></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div id="faixa"></div></div>
+
+<main class="cardapio" id="cardapio">
+  <div class="wrap cab">
+    <h2>Cardápio</h2>
+    <p>Toque em <b>Adicionar</b> nos itens que quiser. No fim, a gente monta a mensagem com tudo e o total.</p>
+  </div>
+  <nav class="abas" aria-label="Categorias do cardápio"><div class="wrap" id="abas"></div></nav>
+  <div class="wrap" id="grupos"></div>
+</main>
+
+<section class="local" id="onde">
+  <div class="wrap">
+    <h2>Onde a gente está</h2>
+    <div><h3>Endereço</h3><p>Rua Artur Esteves, 95 — Centro<br>Cerqueira César, SP · 18760-000</p><p><a href="https://www.google.com/maps/search/?api=1&query=Artur+Esteves+95+Cerqueira+C%C3%A9sar+SP" target="_blank" rel="noopener">Abrir no mapa</a></p></div>
+    <div><h3>Horário</h3><p>Segunda a domingo<br>18h às 23h</p></div>
+    <div><h3>Contato</h3><p><a href="https://wa.me/5514998080078" target="_blank" rel="noopener">(14) 99808-0078</a><br>contato@villageburguer.com.br</p></div>
+  </div>
+</section>
+<footer><div class="wrap">© <span id="ano"></span> Village Artesanal Burguer · Site por CoddersMFM</div></footer>
+
+<div class="sacola" id="sacola" role="region" aria-label="Seu pedido">
+  <div><small id="sacolaQtd">0 itens</small><b id="sacolaTotal">R$ 0,00</b></div>
+  <a class="btn" id="enviar" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+</div>
+
+<script>
+const MENU = [{"c": "Porções", "n": "Batata Frita 100g", "d": "Individual", "p": 6.0, "i": "img/batata100g.webp"}, {"c": "Porções", "n": "Batata Frita 300g", "d": "Serve até duas pessoas", "p": 16.9, "i": "img/batatafrita300g.webp"}, {"c": "Porções", "n": "Batata Australiana 350g", "d": "Bacon, cliente escolhe cheddar/catupiry®", "p": 23.9, "i": "img/batataaustraliana350g.webp"}, {"c": "Porções", "n": "Nuggets", "d": "10 Unidades", "p": 18.9, "i": "img/nuggets.webp"}, {"c": "Porções", "n": "Onion Rings", "d": "10 Unidades", "p": 18.9, "i": "img/onionrings.webp"}, {"c": "Massas", "n": "Monte seu macarrão 500g", "d": "Serve uma pessoa", "p": 30.9, "i": "img/macarrao.webp"}, {"c": "Massas", "n": "Macarrão com Carne em Tiras com Catupiry® Cremoso 500g", "d": "Molho branco, carne em tiras, catupiry® cremoso, cebolinha e queijo mussarela ralado", "p": 30.9, "i": "img/macarrao.webp"}, {"c": "Massas", "n": "Macarrão Bolonhesa 500g", "d": "Molho vermelho, carne moída, tomate em cubos, cheiro verde e queijo mussarela ralado", "p": 30.9, "i": "img/macarrao.webp"}, {"c": "Massas", "n": "Macarrão com Costela Desfiada 500g", "d": "Molho vermelho, costela desfiada, tomate em cubos, cebolinha e queijo parmesão ralado", "p": 30.9, "i": "img/macarrao.webp"}, {"c": "Massas", "n": "Macarrão Molho Branco e Tiras de Frango 500g", "d": "Molho branco, frango em tiras, bacon em cubos, brócolis, cebolinha e queijo mussarela ralado", "p": 30.9, "i": "img/macarrao.webp"}, {"c": "Massas", "n": "Macarrão Tiras de Pernil com Molho Branco 500g", "d": "Molho branco, pernil em tiras, tomate em cubos, cebolinha e queijo mussarela ralado", "p": 30.9, "i": "img/macarrao.webp"}, {"c": "Massas", "n": "Yakisoba 500g", "d": "Macarrão, tiras de carne, tiras de frango, mix de legumes, molho e gergelim", "p": 30.9, "i": "img/yakisoba.webp"}, {"c": "Hot dog", "n": "Hot Dog Simples", "d": "Pão de hot dog, 2 salsichas, ketchup, maionese, mostarda e batata palha", "p": 19.9, "i": "img/hotdog.webp"}, {"c": "Hot dog", "n": "Hot Dog Especial", "d": "Pão de hot dog, 2 salsichas, bacon, ketchup, maionese, mostarda e batata palha + cheddar ou catupiry®", "p": 24.9, "i": "img/hotdog.webp"}, {"c": "Hot dog", "n": "Hot Dog Frango com Catupiry®", "d": "Pão de hot dog, 2 salsichas, frango desfiado, catupiry®, ketchup, maionese, mostarda e batata palha", "p": 24.9, "i": "img/hotdog.webp"}, {"c": "Hot dog", "n": "Hot Dog Costela", "d": "Pão de hot dog, 2 salsichas, costela desfiada, tomate em cubos, ketchup, maionese, mostarda e batata palha", "p": 28.9, "i": "img/novidade.webp", "novo": true}, {"c": "Da casa", "n": "The Village", "d": "Pão brioche, 2x carne, 2x queijo cheddar, 2x bacon, cheddar cremoso, cebola caramelizada e baconese", "p": 46.9, "i": "img/thevillage.webp", "star": true}, {"c": "Da casa", "n": "Village Egg", "d": "Pão brioche, carne, 2x queijo prato, 2x ovo, bacon e baconese.", "p": 29.9, "i": "img/villageegg.webp"}, {"c": "Da casa", "n": "Village Salad", "d": "Pão brioche, carne, queijo prato, picles, cebola roxa, alface, tomate e molho village.", "p": 33.9, "i": "img/villagesalada.webp"}, {"c": "Da casa", "n": "Village Chicken", "d": "Pão brioche, frango grelhado, queijo, bacon, catupiry®, alface e tomate", "p": 31.9, "i": "img/villagechicken.webp"}, {"c": "Da casa", "n": "Village Burguer", "d": "Pão brioche, carne, queijo cheddar ou queijo prato e maionese", "p": 27.9, "i": "img/villageburger.webp"}, {"c": "Gourmet", "n": "Double", "d": "Pão brioche, 2x carne, 2x queijo cheddar, bacon e baconese", "p": 34.9, "i": "img/duble.webp"}, {"c": "Gourmet", "n": "Magnifico", "d": "Pão brioche, carne, queijo cheddar, bacon, alface, tomate, cebola roxa, picles e molho village.", "p": 27.9, "i": "img/magnifico.webp"}, {"c": "Gourmet", "n": "Oklahoma", "d": "Pão brioche, 2x carne, queijo cheddar e cebola grelhada", "p": 29.9, "i": "img/oklahoma.webp"}, {"c": "Gourmet", "n": "Bacon", "d": "Pão brioche, carne, queijo cheddar, bacon, baconese e cebola caramelizada", "p": 26.9, "i": "img/bacon.webp"}, {"c": "Gourmet", "n": "Cheddar/catupiry®", "d": "Pão brioche, carne, queijo cheddar e cheddar cremoso ou catupiry®", "p": 22.9, "i": "img/cheddarecatupiry.webp"}, {"c": "Gourmet", "n": "Costela Gourmet", "d": "Pão brioche, carne, queijo prato, costela desfiada, catupiry® e alho frito.", "p": 41.9, "i": "img/costelagourmet.webp"}, {"c": "Gourmet", "n": "Pernil Gourmet", "d": "Pão brioche, carne, pernil, queijo prato, cebola roxa e barbecue", "p": 36.9, "i": "img/pernilgourmet.webp"}, {"c": "Gourmet", "n": "Onion Gourmet", "d": "Pão brioche, carne, queijo cheddar, bacon, onion e barbecue.", "p": 34.9, "i": "img/oniongourmet.webp"}, {"c": "Gourmet", "n": "Catupiry® Crocante", "d": "Pão brioche, carne, catupiry® empanado, queijo prato, bacon e maionese", "p": 39.9, "i": "img/catupirycrocante.webp"}, {"c": "Gourmet", "n": "Chicken Crocante", "d": "Pão brioche, frango empanado, queijo prato, alface, tomate e maionese defumada ou mostarda e mel", "p": 36.9, "i": "img/chickencrocante.webp"}, {"c": "Clássicos", "n": "X Dog", "d": "Pão com gergelim, carne, queijo prato, bacon, 2x salsicha, batata palha, alface, tomate e maionese", "p": 36.9, "i": "img/xdog.webp"}, {"c": "Clássicos", "n": "X Bacon", "d": "Pão com gergelim, carne, queijo prato, bacon, alface, tomate e maionese", "p": 27.9, "i": "img/xbacon.webp"}, {"c": "Clássicos", "n": "X Egg", "d": "Pão com gergelim, carne, queijo prato, ovo, alface, tomate e maionese", "p": 25.9, "i": "img/xegg.webp"}, {"c": "Clássicos", "n": "X Salada", "d": "Pão com gergelim, carne, queijo prato, alface, tomate e maionese", "p": 23.9, "i": "img/xsalada.webp"}, {"c": "Clássicos", "n": "X Burguer", "d": "Pão com gergelim, carne, queijo prato e maionese", "p": 22.9, "i": "img/xburguer.webp"}, {"c": "Clássicos", "n": "Combo Kids", "d": "Pão brioche, carne, queijo cheddar e ketchup. Acompanha: suco ou refri e batata ou nuggets + fini", "p": 25.9, "i": "img/combokids.webp"}, {"c": "Supremos", "n": "Supremo 1", "d": "Pão brioche, 3x carne, 3x queijo cheddar, 3x bacon, cheddar cremoso", "p": 61.9, "i": "img/supremo1.webp"}, {"c": "Supremos", "n": "Supremo 2", "d": "Pão brioche, 3x carne, 3x queijo cheddar, 3x bacon, 3x ovo", "p": 66.9, "i": "img/supremo2.webp"}, {"c": "Bebidas", "n": "Coca Cola 1L", "d": "Refrigerante tradicional Coca-Cola 1 litro", "p": 10.0, "i": "img/coca.webp"}, {"c": "Bebidas", "n": "Coca Cola 2L", "d": "Refrigerante tradicional Coca-Cola 2 litros", "p": 15.0, "i": "img/coca.webp"}, {"c": "Bebidas", "n": "Coca Cola Zero 2L", "d": "Coca-Cola Zero sem açúcar 2 litros", "p": 15.0, "i": "img/cocazero.webp"}, {"c": "Bebidas", "n": "Fanta Laranja 2L", "d": "Fanta Laranja 2 litros, sabor intenso", "p": 15.0, "i": "img/fantalaranja.webp"}, {"c": "Bebidas", "n": "Sprite 2L", "d": "Sprite 2 litros, sabor cítrico e refrescante", "p": 15.0, "i": "img/sprite.webp"}, {"c": "Bebidas", "n": "Coca Cola 600ML", "d": "Coca-Cola 600ml gelada", "p": 8.0, "i": "img/coca.webp"}, {"c": "Bebidas", "n": "Coca Cola Zero 600ML", "d": "Coca-Cola Zero sem açúcar 600ml", "p": 8.0, "i": "img/cocazero.webp"}, {"c": "Bebidas", "n": "Coca Cola Lata 350ML", "d": "Coca-Cola lata 350ml", "p": 6.0, "i": "img/cocalata.webp"}, {"c": "Bebidas", "n": "Coca Cola Zero Lata 350ML", "d": "Coca-Cola Zero em lata 350ml", "p": 6.0, "i": "img/cocalatazero.webp"}, {"c": "Bebidas", "n": "Fanta Laranja Lata 350ML", "d": "Fanta Laranja em lata 350ml", "p": 6.0, "i": "img/fantalata.webp"}, {"c": "Bebidas", "n": "Fanta Uva Lata 350ML", "d": "Fanta Uva em lata 350ml", "p": 6.0, "i": "img/uvalata.webp"}, {"c": "Bebidas", "n": "Sprite Lata 350ML", "d": "Sprite em lata 350ml", "p": 6.0, "i": "img/spritelata.webp"}, {"c": "Bebidas", "n": "Guaraná Antarctica Lata 350ML", "d": "Guaraná Antarctica em lata 350ml", "p": 6.0, "i": "img/guaranalata.webp"}, {"c": "Bebidas", "n": "Sprite Zero Lata 350ML", "d": "Sprite Zero em lata 350ml", "p": 6.0, "i": "img/spritelatazero.webp"}, {"c": "Bebidas", "n": "Coca Cola Mini 200ML", "d": "Mini Coca-Cola 200ml gelada", "p": 3.0, "i": "img/cocamini.webp"}, {"c": "Bebidas", "n": "Coca Cola Mini Zero 200ML", "d": "Mini Coca-Cola Zero 200ml", "p": 3.0, "i": "img/cocaminizero.webp"}, {"c": "Bebidas", "n": "Sprite Mini 200ML", "d": "Sprite mini 200ml gelado", "p": 3.0, "i": "img/spritemini.webp"}, {"c": "Bebidas", "n": "Fanta Laranja Mini 200ML", "d": "Fanta Laranja mini 200ml", "p": 3.0, "i": "img/fantamini.webp"}, {"c": "Bebidas", "n": "Suco Del Valle Uva 450ML", "d": "Suco Del Valle sabor uva 450ml", "p": 6.0, "i": "img/valleuva.webp"}, {"c": "Bebidas", "n": "Suco Kapo Morango 200ML", "d": "Suco Kapo sabor morango 200ml", "p": 3.0, "i": "img/vallemorango.webp"}, {"c": "Bebidas", "n": "Água Sem Gás", "d": "Água mineral sem gás", "p": 5.0, "i": "img/agua.webp"}, {"c": "Bebidas", "n": "Água Com Gás", "d": "Água mineral com gás", "p": 5.0, "i": "img/aguagas.webp"}, {"c": "Bebidas", "n": "Cerveja Brahma Lata 350ML", "d": "Cerveja Brahma Pilsen 350ml", "p": 6.0, "i": "img/brahma.webp"}, {"c": "Bebidas", "n": "Cerveja Original Lata 350ML", "d": "Cerveja Original 350ml", "p": 6.0, "i": "img/original.webp"}];
+const ORDEM = ['Da casa','Gourmet','Supremos','Clássicos','Hot dog','Massas','Porções','Bebidas'];
+const NOTAS = {'Da casa':'as receitas que levam o nome','Gourmet':'pão brioche e combinações da casa','Supremos':'para quem chegou com fome','Clássicos':'pão com gergelim, do jeito de sempre','Hot dog':'duas salsichas e batata palha','Massas':'500g, serve uma pessoa','Porções':'para dividir (ou não)','Bebidas':'geladas'};
+const WA = '5514998080078';
+const brl = v => v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pedido = new Map();
+
+const abas = document.getElementById('abas'), grupos = document.getElementById('grupos');
+ORDEM.forEach(cat=>{
+  const itens = MENU.map((x,i)=>({...x,id:i})).filter(x=>x.c===cat);
+  if(!itens.length) return;
+  const slug = cat.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\s+/g,'-');
+  abas.insertAdjacentHTML('beforeend',`<a href="#${slug}">${cat}</a>`);
+  grupos.insertAdjacentHTML('beforeend',`<section class="grupo" id="${slug}"><h3>${cat} <small>${NOTAS[cat]||''}</small></h3><div class="lista">${itens.map(x=>`
+    <article class="item${x.star?' destaque':''}" data-id="${x.id}">
+      ${x.novo?'<span class="tag">Novo</span>':''}
+      <img decoding="async" src="${x.i}" alt="${esc(x.n)}" loading="lazy" width="108" height="108">
+      <div><h4>${esc(x.n)}</h4><p>${esc(x.d)}</p>
+        <div class="pe"><span class="preco">${brl(x.p)}</span>
+          <button class="add" type="button" aria-label="Adicionar ${esc(x.n)}">Adicionar</button>
+          <span class="qtd"><button type="button" data-d="-1" aria-label="Tirar um">−</button><span class="n">1</span><button type="button" data-d="1" aria-label="Pôr mais um">+</button></span>
+        </div></div>
+    </article>`).join('')}</div></section>`);
+});
+
+function atualizar(){
+  let n=0,t=0; pedido.forEach((q,id)=>{n+=q;t+=q*MENU[id].p});
+  document.getElementById('sacola').classList.toggle('on',n>0);
+  document.getElementById('sacolaQtd').textContent = n===1?'1 item':n+' itens';
+  document.getElementById('sacolaTotal').textContent = brl(t);
+  const h=new Date().getHours(), oi=h<12?'Bom dia':h<18?'Boa tarde':'Boa noite';
+  const linhas=[...pedido].map(([id,q])=>`${q}x ${MENU[id].n} — ${brl(q*MENU[id].p)}`);
+  const msg=`${oi}! Quero fazer um pedido:\n\n${linhas.join('\n')}\n\nTotal: ${brl(t)}\n\nNome:\nEndereço (ou retirada):\nPagamento:`;
+  document.getElementById('enviar').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+}
+grupos.addEventListener('click',e=>{
+  const card=e.target.closest('.item'); if(!card) return;
+  const id=+card.dataset.id;
+  if(e.target.classList.contains('add')) pedido.set(id,1);
+  else if(e.target.dataset.d) { const q=(pedido.get(id)||0)+(+e.target.dataset.d); q>0?pedido.set(id,q):pedido.delete(id); }
+  else return;
+  card.classList.toggle('tem',pedido.has(id));
+  card.querySelector('.n').textContent=pedido.get(id)||1;
+  atualizar();
+});
+
+// aberto agora? (18h–23h, horário de Brasília)
+(function(){
+  const h=+new Intl.DateTimeFormat('pt-BR',{hour:'numeric',hour12:false,timeZone:'America/Sao_Paulo'}).format(new Date());
+  const aberto=h>=18&&h<23, el=document.getElementById('status');
+  el.classList.toggle('aberto',aberto);
+  document.getElementById('statusTxt').textContent = aberto?'Aberto agora · até 23h':'Fechado · abrimos às 18h';
+})();
+
+// abas acompanham a rolagem
+const links=[...abas.querySelectorAll('a')];
+const obs=new IntersectionObserver(es=>es.forEach(en=>{
+  if(!en.isIntersecting) return;
+  links.forEach(l=>l.classList.toggle('ativo',l.hash==='#'+en.target.id));
+  const a=links.find(l=>l.hash==='#'+en.target.id);
+  if(a) abas.scrollTo({left:a.offsetLeft-abas.clientWidth/2+a.clientWidth/2,behavior:'smooth'});
+}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.grupo').forEach(g=>obs.observe(g));
+const faixa=['Pão brioche','Carne no ponto','Molho da casa','Batata crocante','18h às 23h','Cerqueira César'].map(t=>t+'<span>●</span>').join('');
+document.getElementById('faixa').innerHTML=faixa+faixa+faixa+faixa;
+document.getElementById('ano').textContent=new Date().getFullYear();
+</script>
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>

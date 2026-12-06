@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta property="og:title" content="Aurelia Capilar">
+<meta property="og:description" content="Prótese capilar sob medida, sem cirurgia. Avaliação capilar gratuita.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurelia Capilar | Prótese capilar sob medida</title>
+<meta name="description" content="Prótese capilar sob medida, sem cirurgia, com corte e acabamento no mesmo atendimento. Agende sua avaliação gratuita pelo WhatsApp.">
+<meta name="theme-color" content="#0C0B09">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tailwind.css">
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { background: #0C0B09; color: #EDE8DF; font-family: 'Hanken Grotesk', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 500; letter-spacing: -0.02em; }
+  :focus-visible { outline: 2px solid #C5A059; outline-offset: 3px; }
+  .hero-in { opacity: 0; transform: translateY(14px); animation: in .8s cubic-bezier(.2,.7,.2,1) forwards; }
+  .hero-in:nth-child(2) { animation-delay: .1s } .hero-in:nth-child(3) { animation-delay: .2s } .hero-in:nth-child(4) { animation-delay: .3s }
+  @keyframes in { to { opacity: 1; transform: none; } }
+  /* Comparador antes/depois */
+  .ba { position: relative; overflow: hidden; aspect-ratio: 2/3; background: #1a1814; touch-action: pan-y; }
+  .ba .layer { position: absolute; inset: 0; background-size: cover; background-position: center top; }
+  .ba .after { clip-path: inset(0 0 0 var(--pos, 50%)); }
+  .ba input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+  .ba .handle { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; background: #EDE8DF; pointer-events: none; }
+  .ba .handle::after { content: ''; position: absolute; top: 50%; left: 50%; width: 40px; height: 40px; transform: translate(-50%,-50%); border-radius: 50%; background: #EDE8DF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%230C0B09' stroke-width='2'%3E%3Cpath d='M7 5l-5 5 5 5M13 5l5 5-5 5'/%3E%3C/svg%3E") center no-repeat; }
+  .ba:focus-within { outline: 2px solid #C5A059; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero-in { animation: none; opacity: 1; transform: none; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<div class="border-b border-white/10 text-center text-xs sm:text-sm py-2 px-4 text-bone/70">
+  Avaliação capilar gratuita.
+  <a href="#contato" data-wa="Olá! Quero agendar minha avaliação capilar gratuita." class="wa text-gold underline underline-offset-4 ml-1">Reservar horário</a>
+</div>
+
+<header class="sticky top-0 z-40 bg-ink/90 backdrop-blur border-b border-white/10">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between" aria-label="Principal">
+    <a href="#topo" class="font-serif text-xl tracking-tight">Aurelia <span class="text-gold">Capilar</span></a>
+    <ul class="hidden md:flex items-center gap-8 text-sm text-bone/75">
+      <li><a class="hover:text-gold transition" href="#vantagens">Vantagens</a></li>
+      <li><a class="hover:text-gold transition" href="#servicos">Serviços</a></li>
+      <li><a class="hover:text-gold transition" href="#jornada">Como funciona</a></li>
+      <li><a class="hover:text-gold transition" href="#resultados">Resultados</a></li>
+    </ul>
+    <div class="flex items-center gap-2">
+      <a href="#contato" data-wa="Olá! Gostaria de agendar uma consulta." class="wa hidden sm:inline-block bg-gold text-black font-semibold text-sm px-5 py-2.5 rounded-md hover:bg-[#d2ad68] transition">Agendar consulta</a>
+      <button id="menuBtn" class="md:hidden p-2 -mr-2" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-white/10 bg-ink px-5 pb-5">
+    <ul>
+      <li><a class="block py-3 border-b border-white/10" href="#vantagens">Vantagens</a></li>
+      <li><a class="block py-3 border-b border-white/10" href="#servicos">Serviços</a></li>
+      <li><a class="block py-3 border-b border-white/10" href="#jornada">Como funciona</a></li>
+      <li><a class="block py-3 border-b border-white/10" href="#resultados">Resultados</a></li>
+    </ul>
+    <a href="#contato" data-wa="Olá! Gostaria de agendar uma consulta." class="wa mt-4 block text-center bg-gold text-black font-semibold px-5 py-3 rounded-md">Agendar consulta</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- Hero -->
+<section class="max-w-6xl mx-auto px-5 pt-10 pb-16 md:pt-16 md:pb-24 grid md:grid-cols-12 gap-10 md:gap-14 items-center">
+  <div class="md:col-span-7">
+    <h1 class="hero-in text-[2.7rem] leading-[1.03] sm:text-6xl lg:text-[4.6rem]">Cabelo de volta, sem cirurgia.</h1>
+    <p class="hero-in mt-6 text-lg text-bone/75 max-w-lg leading-relaxed">Prótese capilar feita sob medida para a sua cabeça, aplicada e cortada por quem faz isso todos os dias. Você sai da cadeira com o cabelo pronto.</p>
+    <div class="hero-in mt-8 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-7">
+      <a href="#contato" data-wa="Olá! Quero agendar uma avaliação pelo WhatsApp." class="wa bg-gold text-black font-semibold px-7 py-4 rounded-md text-center hover:bg-[#d2ad68] transition">Agendar avaliação pelo WhatsApp</a>
+      <a href="#resultados" class="font-semibold underline underline-offset-[6px] decoration-gold/70 hover:decoration-gold text-center sm:text-left">Ver antes e depois</a>
+    </div>
+    <p class="hero-in mt-10 text-sm text-bone/60">Nota 5.0 nas avaliações. Mais de 2.000 clientes atendidos.</p>
+  </div>
+  <div class="md:col-span-5 hero-in">
+    <div class="relative ml-3 mb-3 md:ml-4 md:mb-4">
+      <span class="absolute -left-3 -bottom-3 md:-left-4 md:-bottom-4 w-full h-full border border-gold/60 rounded-sm" aria-hidden="true"></span>
+      <img decoding="async" fetchpriority="high" src="assets/img-9d7a59e2e6.webp" alt="Profissional de óculos e camisa preta, de braços cruzados, dentro do estúdio" width="720" height="900" class="relative w-full h-auto rounded-sm block">
+    </div>
+  </div>
+</section>
+
+<!-- Vantagens -->
+<section id="vantagens" class="border-y border-white/10">
+  <div class="max-w-6xl mx-auto px-5 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
+    <div class="border-t border-gold/60 pt-4">
+      <h3 class="text-xl">Sem cirurgia</h3>
+      <p class="mt-2 text-sm text-bone/65 leading-relaxed">Sem corte, sem anestesia e sem tempo de recuperação. Você volta à rotina no mesmo dia.</p>
+    </div>
+    <div class="border-t border-gold/60 pt-4">
+      <h3 class="text-xl">Sob medida</h3>
+      <p class="mt-2 text-sm text-bone/65 leading-relaxed">Base, cor e densidade combinadas com o seu cabelo e com o formato da sua cabeça.</p>
+    </div>
+    <div class="border-t border-gold/60 pt-4">
+      <h3 class="text-xl">Acabamento natural</h3>
+      <p class="mt-2 text-sm text-bone/65 leading-relaxed">A linha da frente é trabalhada para se misturar ao seu cabelo e ao corte.</p>
+    </div>
+    <div class="border-t border-gold/60 pt-4">
+      <h3 class="text-xl">Acompanhamento</h3>
+      <p class="mt-2 text-sm text-bone/65 leading-relaxed">Retornos para limpeza e ajuste mantêm a prótese firme e com o corte em dia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Serviços -->
+<section id="servicos" class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+  <h2 class="text-3xl sm:text-4xl max-w-xl leading-tight">O que fazemos no estúdio</h2>
+  <div class="mt-10 border-b border-white/10">
+    <div class="grid md:grid-cols-12 gap-2 md:gap-6 py-7 border-t border-white/10 group">
+      <h3 class="md:col-span-4 text-2xl group-hover:text-gold transition">Prótese capilar sob medida</h3>
+      <p class="md:col-span-6 text-bone/65 leading-relaxed">Base fina e respirável, com cor e curvatura escolhidas para você. Indicada para entradas, falhas no topo e rareamento.</p>
+      <a href="#contato" data-wa="Olá! Quero saber mais sobre a prótese capilar sob medida." class="wa md:col-span-2 md:text-right text-gold font-semibold underline underline-offset-4">Perguntar</a>
+    </div>
+    <div class="grid md:grid-cols-12 gap-2 md:gap-6 py-7 border-t border-white/10 group">
+      <h3 class="md:col-span-4 text-2xl group-hover:text-gold transition">Manutenção e recolocação</h3>
+      <p class="md:col-span-6 text-bone/65 leading-relaxed">Limpeza, ajuste de fixação e troca quando necessário, para manter o acabamento do primeiro dia.</p>
+      <a href="#contato" data-wa="Olá! Quero agendar a manutenção da minha prótese." class="wa md:col-span-2 md:text-right text-gold font-semibold underline underline-offset-4">Agendar</a>
+    </div>
+    <div class="grid md:grid-cols-12 gap-2 md:gap-6 py-7 border-t border-white/10 group">
+      <h3 class="md:col-span-4 text-2xl group-hover:text-gold transition">Corte e degradê</h3>
+      <p class="md:col-span-6 text-bone/65 leading-relaxed">O corte é feito com a prótese aplicada, para que ela e o seu cabelo natural formem um só visual.</p>
+      <a href="#contato" data-wa="Olá! Quero agendar um corte com prótese." class="wa md:col-span-2 md:text-right text-gold font-semibold underline underline-offset-4">Agendar</a>
+    </div>
+    <div class="grid md:grid-cols-12 gap-2 md:gap-6 py-7 border-t border-white/10 group">
+      <h3 class="md:col-span-4 text-2xl group-hover:text-gold transition">Barba e sobrancelhas</h3>
+      <p class="md:col-span-6 text-bone/65 leading-relaxed">Desenho, alinhamento e acabamento para fechar o visual no mesmo atendimento.</p>
+      <a href="#contato" data-wa="Olá! Quero agendar barba e sobrancelhas." class="wa md:col-span-2 md:text-right text-gold font-semibold underline underline-offset-4">Agendar</a>
+    </div>
+  </div>
+</section>
+
+<!-- Jornada -->
+<section id="jornada" class="border-y border-white/10">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+    <h2 class="text-3xl sm:text-4xl max-w-xl leading-tight">Do primeiro contato ao cabelo pronto</h2>
+    <ol class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
+      <li class="border-t border-white/15 pt-5">
+        <span class="font-serif text-4xl text-gold">1</span>
+        <h3 class="mt-3 text-xl">Avaliação</h3>
+        <p class="mt-2 text-sm text-bone/65 leading-relaxed">Conversamos sobre o que você quer e analisamos a área a cobrir.</p>
+      </li>
+      <li class="border-t border-white/15 pt-5">
+        <span class="font-serif text-4xl text-gold">2</span>
+        <h3 class="mt-3 text-xl">Escolha do modelo</h3>
+        <p class="mt-2 text-sm text-bone/65 leading-relaxed">Definimos base, cor, densidade e desenho da linha frontal.</p>
+      </li>
+      <li class="border-t border-white/15 pt-5">
+        <span class="font-serif text-4xl text-gold">3</span>
+        <h3 class="mt-3 text-xl">Aplicação e corte</h3>
+        <p class="mt-2 text-sm text-bone/65 leading-relaxed">A prótese é aplicada e cortada no mesmo atendimento, com você acompanhando.</p>
+      </li>
+      <li class="border-t border-white/15 pt-5">
+        <span class="font-serif text-4xl text-gold">4</span>
+        <h3 class="mt-3 text-xl">Manutenção</h3>
+        <p class="mt-2 text-sm text-bone/65 leading-relaxed">Retornos periódicos para limpar, ajustar e renovar o corte.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Resultados -->
+<section id="resultados" class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+  <div class="md:flex md:items-end md:justify-between gap-8">
+    <h2 class="text-3xl sm:text-4xl max-w-xl leading-tight">Antes e depois de clientes do estúdio</h2>
+    <p class="mt-3 md:mt-0 text-sm text-bone/60 max-w-xs">Arraste a linha para comparar. Os resultados variam de pessoa para pessoa.</p>
+  </div>
+  <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <figure>
+      <div class="ba" style="--pos:50%">
+        <div class="layer" style="background-image:url(assets/img-2a2bf3118b.webp)"></div>
+        <div class="layer after" style="background-image:url(assets/img-5e059893e5.webp)"></div>
+        <span class="absolute top-3 left-3 text-xs bg-black/65 text-bone px-2.5 py-1 rounded">Antes</span>
+        <span class="absolute top-3 right-3 text-xs bg-gold text-black font-semibold px-2.5 py-1 rounded">Depois</span>
+        <div class="handle"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do cliente 1">
+      </div>
+      <figcaption class="mt-3 text-sm text-bone/65">Entradas marcadas e fios finos no topo.</figcaption>
+    </figure>
+    <figure class="lg:mt-12">
+      <div class="ba" style="--pos:50%">
+        <div class="layer" style="background-image:url(assets/img-a5e14483d6.webp)"></div>
+        <div class="layer after" style="background-image:url(assets/img-6bdeb5f026.webp)"></div>
+        <span class="absolute top-3 left-3 text-xs bg-black/65 text-bone px-2.5 py-1 rounded">Antes</span>
+        <span class="absolute top-3 right-3 text-xs bg-gold text-black font-semibold px-2.5 py-1 rounded">Depois</span>
+        <div class="handle"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do cliente 2">
+      </div>
+      <figcaption class="mt-3 text-sm text-bone/65">Falhas na frente e no topo, vista de frente.</figcaption>
+    </figure>
+    <figure class="sm:col-span-2 sm:max-w-[calc(50%-0.75rem)] sm:mx-auto lg:col-span-1 lg:max-w-none lg:mx-0 lg:mt-24">
+      <div class="ba" style="--pos:50%">
+        <div class="layer" style="background-image:url(assets/img-2d698608a6.webp)"></div>
+        <div class="layer after" style="background-image:url(assets/img-e4b809bc59.webp)"></div>
+        <span class="absolute top-3 left-3 text-xs bg-black/65 text-bone px-2.5 py-1 rounded">Antes</span>
+        <span class="absolute top-3 right-3 text-xs bg-gold text-black font-semibold px-2.5 py-1 rounded">Depois</span>
+        <div class="handle"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do cliente 3">
+      </div>
+      <figcaption class="mt-3 text-sm text-bone/65">Mesmo cliente, vista de cima.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contato" class="bg-gold text-black">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-24 md:flex md:items-end md:justify-between gap-10">
+    <div class="max-w-2xl">
+      <h2 class="text-4xl sm:text-5xl lg:text-6xl leading-[1.05]">Vamos ver o que a prótese faz pelo seu cabelo.</h2>
+      <p class="mt-5 text-lg text-black/75 max-w-lg">Mande uma mensagem e agende a sua avaliação gratuita. Sem compromisso.</p>
+    </div>
+    <a href="#" data-wa="Olá! Quero agendar minha avaliação capilar gratuita." class="wa mt-8 md:mt-0 inline-flex items-center gap-3 bg-black text-bone font-semibold px-8 py-4 rounded-md hover:bg-[#1c1a16] transition shrink-0">
+      <svg class="w-5 h-5 text-[#25D366]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+      Agendar pelo WhatsApp
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="text-sm text-bone/65">
+  <div class="max-w-6xl mx-auto px-5 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+    <div>
+      <p class="font-serif text-xl text-bone">Aurelia <span class="text-gold">Capilar</span></p>
+      <p class="mt-3 leading-relaxed">Prótese capilar sob medida, com corte e acabamento no mesmo lugar.</p>
+    </div>
+    <div>
+      <p class="text-bone font-semibold mb-3">Links</p>
+      <ul class="space-y-2">
+        <li><a class="hover:text-gold transition" href="#vantagens">Vantagens</a></li>
+        <li><a class="hover:text-gold transition" href="#servicos">Serviços</a></li>
+        <li><a class="hover:text-gold transition" href="#jornada">Como funciona</a></li>
+        <li><a class="hover:text-gold transition" href="#resultados">Resultados</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="text-bone font-semibold mb-3">Endereço e horário</p>
+      <address class="not-italic space-y-2 leading-relaxed">
+        <p>Av. Paulista, 1842, conjunto 71<br>Bela Vista, São Paulo, SP, CEP 01310-200</p>
+        <p>Segunda a sexta, das 9h às 19h<br>Sábado, das 9h às 14h</p>
+      </address>
+    </div>
+    <div>
+      <p class="text-bone font-semibold mb-3">Redes sociais</p>
+      <ul class="space-y-2">
+        <li><a class="hover:text-gold transition" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a class="hover:text-gold transition" href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a class="hover:text-gold transition" href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-5 py-6 text-xs leading-relaxed text-bone/50">
+      <p>Aurelia Capilar, CNPJ 12.345.678/0001-90. Responsável: Nome Sobrenome.</p>
+      <p class="mt-2">Os resultados variam de acordo com cada pessoa. A prótese capilar é um procedimento estético e não trata a causa da queda de cabelo.</p>
+      <p class="mt-2">© <span id="ano"></span> Aurelia Capilar. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" data-wa="Olá! Vim pelo site e gostaria de falar com a equipe." class="wa fixed z-50 bottom-5 right-5 w-14 h-14 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl sm:hidden" aria-label="Falar pelo WhatsApp">
+  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>
+</a>
+
+<script>
+  // Troque pelo número real (DDI + DDD + número, só dígitos)
+  const WHATSAPP_NUMBER = '5511912345678';
+  document.querySelectorAll('.wa').forEach(a => {
+    a.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(a.dataset.wa || 'Olá! Gostaria de mais informações.');
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+  const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => btn.setAttribute('aria-expanded', menu.classList.toggle('hidden') === false));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); }));
+  document.querySelectorAll('.ba').forEach(el => {
+    const input = el.querySelector('input');
+    const set = () => el.style.setProperty('--pos', input.value + '%');
+    input.addEventListener('input', set); set();
+  });
+  document.getElementById('ano').textContent = new Date().getFullYear();
+</script>
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>

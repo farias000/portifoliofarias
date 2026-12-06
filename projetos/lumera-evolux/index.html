@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumera Evolux · Sites, apps e sistemas sob medida</title>
+<meta name="description" content="A Lumera Evolux cria sites, aplicativos, sistemas sob medida e influenciadoras de IA para empresas. Fale com a equipe pelo WhatsApp.">
+<meta property="og:title" content="Lumera Evolux">
+<meta property="og:description" content="Sites, apps, sistemas sob medida e influenciadoras de IA.">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#17152B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2317152B'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23FFB238'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#17152B;--tinta2:#25223F;--lilas:#ECEAF4;--lume:#FFB238;--indigo:#5140F0;--suave:#5E5A78;--f:'Bricolage Grotesque',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 18px/1.55 var(--f);color:var(--tinta);background:var(--lilas);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:3px}
+.wrap{width:min(1180px,100% - 44px);margin-inline:auto}
+header{position:absolute;top:0;left:0;right:0;z-index:10;color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+.marca{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.marca i{width:14px;height:14px;border-radius:50%;background:var(--lume);box-shadow:0 0 18px var(--lume)}
+nav{display:flex;gap:28px;font-size:16px}
+nav a{text-decoration:none;opacity:.8}nav a:hover{opacity:1}
+
+.hero{position:relative;background:var(--tinta);color:#fff;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;--x:70%;--y:40%}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(520px circle at var(--x) var(--y),rgba(255,178,56,.30),rgba(81,64,240,.14) 45%,transparent 70%);transition:background .1s}
+.palavra{position:absolute;right:-2vw;top:50%;transform:translateY(-58%);font-weight:800;font-size:clamp(120px,24vw,380px);line-height:.8;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);
+  background:radial-gradient(360px circle at var(--x) var(--y),#FFD48A,rgba(255,178,56,.0) 60%);-webkit-background-clip:text;background-clip:text;pointer-events:none;user-select:none}
+.hero .wrap{position:relative;padding:0 0 84px}
+.hero h1{font-weight:700;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spacing:-.035em;max-width:13ch}
+.hero p{max-width:46ch;margin:24px 0 34px;color:#CFCBE6;font-size:20px}
+.btn{display:inline-block;background:var(--lume);color:var(--tinta);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:12px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.out{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);margin-left:8px}
+
+section{padding:110px 0}
+h2{font-weight:700;font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.03em;max-width:16ch}
+.intro{color:var(--suave);max-width:52ch;margin-top:18px}
+.servicos .lista{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:56px;border-top:1px solid #d4d1e3}
+.serv{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:28px 0;border-bottom:1px solid #d4d1e3}
+.serv svg{width:28px;height:28px;stroke:var(--indigo);fill:none;stroke-width:1.6;margin-top:4px}
+.serv h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
+.serv p{color:var(--suave);font-size:16px;margin-top:4px}
+.serv.ia{grid-column:1/-1;background:var(--tinta);color:#fff;border-radius:20px;padding:34px;margin-top:28px;border:0;grid-template-columns:60px 1fr auto;align-items:center}
+.serv.ia svg{stroke:var(--lume);width:40px;height:40px}
+.serv.ia p{color:#cfcbe6}
+.serv.ia h3{font-size:28px}
+
+.equipe{background:#fff}
+.time{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px}
+.pessoa img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:16px;background:var(--lilas)}
+.pessoa b{display:block;font-size:19px;margin-top:14px;letter-spacing:-.01em;line-height:1.25}
+.pessoa span{color:var(--suave);font-size:15px}
+
+.contato{background:var(--tinta);color:#fff}
+.contato .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.contato .intro{color:#cfcbe6}
+.canais{margin-top:36px;display:grid;gap:14px;font-size:17px}
+.canais a{text-decoration:none;display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:12px}
+.canais a span{color:#a7a2c8}
+form{background:var(--tinta2);border-radius:20px;padding:30px}
+label{display:block;font-size:15px;color:#cfcbe6;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:13px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:#1c1a33;color:#fff;font:inherit;font-size:16px}
+textarea{min-height:120px;resize:vertical}
+form .btn{border:0;cursor:pointer;width:100%;font:inherit;font-weight:700}
+footer{background:var(--tinta);color:#8f8ab0;font-size:15px;padding:0 0 90px}
+footer .wrap{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:900px){
+  nav{display:none}
+  .servicos .lista,.contato .wrap{grid-template-columns:1fr}
+  .serv.ia{grid-template-columns:1fr}
+  .time{grid-template-columns:1fr 1fr}
+  .btn.out{margin:10px 0 0}
+  section{padding:80px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="marca" href="#"><i></i>Lumera Evolux</a><nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#equipe">Equipe</a><a href="#contato">Contato</a></nav></div></header>
+
+<section class="hero" id="hero">
+  <div class="palavra" aria-hidden="true">lume</div>
+  <div class="wrap">
+    <h1>A gente tira a sua ideia do papel e coloca no ar.</h1>
+    <p>Sites, aplicativos e sistemas sob medida para empresas que querem vender mais e trabalhar menos no braço.</p>
+    <a class="btn" href="#contato">Contar meu projeto</a><a class="btn out" href="#servicos">Ver serviços</a>
+  </div>
+</section>
+
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <h2>O que a gente faz</h2>
+    <p class="intro">Do primeiro rascunho ao produto rodando: desenho, código, publicação e acompanhamento.</p>
+    <div class="lista">
+      <div class="serv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><div><h3>Sites</h3><p>Rápidos, bonitos no celular e preparados para aparecer no Google.</p></div></div>
+      <div class="serv"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><div><h3>Aplicativos</h3><p>Android e iPhone com uma base só, sem travar e sem confusão.</p></div></div>
+      <div class="serv"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><div><h3>Design de telas</h3><p>Interfaces claras que o seu cliente entende de primeira.</p></div></div>
+      <div class="serv"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><div><h3>Sistemas sob medida</h3><p>Automatizamos cadastros, agendas, estoque e relatórios do seu jeito.</p></div></div>
+      <div class="serv"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><div><h3>Velocidade e SEO</h3><p>Ajustamos o que deixa o site lento e o que esconde ele das buscas.</p></div></div>
+      <div class="serv"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><h3>Segurança</h3><p>Dados protegidos, backups e boas práticas desde o primeiro dia.</p></div></div>
+      <div class="serv ia"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18 9.5l-4.2 1.9L12 16l-1.8-4.6L6 9.5l4.2-1.9z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><div><h3>Influenciadoras de IA</h3><p>Personagens virtuais hiper-realistas que representam a sua marca nas redes e geram engajamento todos os dias.</p></div><a class="btn" href="#contato">Quero uma</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="equipe" id="equipe">
+  <div class="wrap">
+    <h2>Quem faz</h2>
+    <div class="time">
+      <div class="pessoa"><img decoding="async" src="img/paula.webp" alt="Ana Paula Gomes Casaes" loading="lazy"><b>Ana Paula Gomes Casaes</b><span>Administrativo, financeiro e dados</span></div>
+      <div class="pessoa"><img decoding="async" src="img/farias.webp" alt="Fellipe Farias" loading="lazy"><b>Fellipe Farias</b><span>Tecnologia web</span></div>
+      <div class="pessoa"><img decoding="async" src="img/edu.webp" alt="Eduardo Aparecido do Nascimento" loading="lazy"><b>Eduardo Aparecido do Nascimento</b><span>Tecnologia e inovação</span></div>
+      <div class="pessoa"><img decoding="async" src="img/keila.webp" alt="Keila Xavier da Silva" loading="lazy"><b>Keila Xavier da Silva</b><span>Growth e marketing</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Conta pra gente o que você precisa.</h2>
+      <p class="intro">Respondemos no mesmo dia útil. Se preferir, chame direto em um dos canais.</p>
+      <div class="canais">
+        <a href="https://wa.me/5511987654321" target="_blank" rel="noopener">WhatsApp <span>+55 11 98765-4321</span></a>
+        <a href="https://instagram.com/lumera.evolux" target="_blank" rel="noopener">Instagram <span>@lumera.evolux</span></a>
+        <a href="mailto:hello@lumera-evolux.com">E-mail <span>hello@lumera-evolux.com</span></a>
+      </div>
+    </div>
+    <form id="form">
+      <label>Seu nome<input name="nome" required autocomplete="name"></label>
+      <label>O que você precisa
+        <select name="tipo"><option>Site</option><option>Aplicativo</option><option>Sistema sob medida</option><option>Influenciadora de IA</option><option>Ainda não sei</option></select></label>
+      <label>Conte um pouco do projeto<textarea name="msg" required></textarea></label>
+      <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+<footer><div class="wrap"><span>© <span id="ano"></span> Lumera Evolux</span><span>Transformando ideias em realidade digital.</span></div></footer>
+<script>
+const hero=document.getElementById('hero');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--x',(e.clientX-r.left)+'px');hero.style.setProperty('--y',(e.clientY-r.top)+'px')});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+  const t=`Olá, Lumera! Sou ${f.get('nome')}.\nPreciso de: ${f.get('tipo')}\n\n${f.get('msg')}`;
+  window.open('https://wa.me/5511987654321?text='+encodeURIComponent(t),'_blank','noopener')});
+document.getElementById('ano').textContent=new Date().getFullYear();
+</script>
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>
