@@ -1,7 +1,7 @@
 # CoddersMFM · Portfólio
 
 Sites, cardápios, lojas e sistemas sob medida para pequenos negócios.
-O portfólio fica na raiz (`index.html`) e cada site fica em `projetos/<nome>/`.
+O portfólio fica na raiz (`index.html`), a galeria com todos os sites (inclusive os que estão só na Hostinger) fica em `galeria/`, e cada site fica em `projetos/<nome>/`.
 
 ## Projetos
 
@@ -21,6 +21,8 @@ O portfólio fica na raiz (`index.html`) e cada site fica em `projetos/<nome>/`.
 | [Leandro Lima](projetos/leandro-filmmaker/) | Serviços | Fotos de 84 MB para 2,4 MB |
 | [Helena Albuquerque Advocacia](projetos/helena-advocacia/) | Serviços | SEO e ícone |
 | [Raiz](projetos/raiz-cardapio/) | Gastronomia | SEO e ícone |
+
+Também estão em `projetos/`, publicados como estavam na pasta de trabalho (só otimizados): [Equipe Mavericks](projetos/equipe-mavericks/), [BarberPro](projetos/barberpro/) e o [portfólio pessoal do Fellipe](projetos/fellipe-farias/).
 
 Em todos: `lang`, descrição e Open Graph para Google e WhatsApp, favicon, `loading="lazy"` e `alt` nas imagens, e um atalho de volta para o portfólio.
 

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="description" content="BarberPro: agendamento e gestão para barbearias, com área do cliente, do barbeiro e do administrador.">
+<meta property="og:title" content="BarberPro">
+<meta property="og:description" content="BarberPro: agendamento e gestão para barbearias, com área do cliente, do barbeiro e do administrador.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberPro - Gestão Completa para Barbearias</title>
+    <link rel="stylesheet" href="tailwind.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="theme-color" content="#1a1a1a">
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Navigation -->
+    <nav class="bg-gray-900/95 backdrop-blur-sm fixed w-full z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-cut text-amber-500 text-2xl"></i>
+                    <span class="text-xl font-bold">BarberPro</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-white transition">Início</a>
+                    <a href="#features" class="text-gray-300 hover:text-white transition">Recursos</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white transition">Contato</a>
+                </div>
+                <div class="flex space-x-2">
+                    <button onclick="showLoginModal('client')" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-md transition">Cliente</button>
+                    <button onclick="showLoginModal('barber')" class="bg-green-600 hover:bg-green-700 px-4 py-2 rounded-md transition">Barbeiro</button>
+                    <button onclick="showLoginModal('admin')" class="bg-amber-600 hover:bg-amber-700 px-4 py-2 rounded-md transition">Admin</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center justify-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Gestão <span class="text-amber-500">Completa</span> para Barbearias
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                Controle total da sua barbearia em um só lugar. Agendamentos online, pagamentos, estoque e fidelidade de clientes.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="showSignupModal()" class="bg-amber-600 hover:bg-amber-700 px-8 py-3 rounded-md text-lg font-semibold transition hover-scale">
+                    Começar Grátis
+                </button>
+                <button onclick="scrollToSection('features')" class="border border-gray-600 hover:border-white px-8 py-3 rounded-md text-lg transition">
+                    Ver Demo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center mb-12">Recursos Completos</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Mesmos cards de recursos do código original -->
+                <div class="glass-effect p-6 rounded-lg hover-scale">
+                    <i class="fas fa-calendar-alt text-4xl text-amber-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Agendamento Online</h3>
+                    <p class="text-gray-400">Clientes marcam horários 24/7 com escolha de profissional e serviço</p>
+                </div>
+                <!-- Outros cards permanecem iguais -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+        <div class="bg-gray-800 p-8 rounded-lg max-w-md w-full mx-4">
+            <h2 class="text-2xl font-bold mb-6">Entrar na Plataforma</h2>
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium mb-2">Email</label>
+                    <input id="loginEmail" type="email" class="w-full p-3 bg-gray-700 rounded-md" placeholder="seu@email.com">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">Senha</label>
+                    <input id="loginPassword" type="password" class="w-full p-3 bg-gray-700 rounded-md" placeholder="••••••••">
+                </div>
+                <button onclick="login()" class="w-full bg-amber-600 hover:bg-amber-700 py-3 rounded-md transition">Entrar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+        <div class="bg-gray-800 p-8 rounded-lg max-w-md w-full mx-4">
+            <h2 class="text-2xl font-bold mb-6">Criar Conta</h2>
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium mb-2">Nome</label>
+                    <input type="text" class="w-full p-3 bg-gray-700 rounded-md" placeholder="Seu Nome">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">Email</label>
+                    <input type="email" class="w-full p-3 bg-gray-700 rounded-md" placeholder="seu@email.com">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">Senha</label>
+                    <input type="password" class="w-full p-3 bg-gray-700 rounded-md" placeholder="••••••••">
+                </div>
+                <button onclick="signup()" class="w-full bg-amber-600 hover:bg-amber-700 py-3 rounded-md transition">Criar Conta</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>

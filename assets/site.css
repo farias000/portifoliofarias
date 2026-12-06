@@ -145,3 +145,5 @@ footer a{color:var(--preto)}
   .abertura p{font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+.ver-galeria{margin-top:40px;text-align:center}

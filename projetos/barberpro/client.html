@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberPro - Dashboard do Cliente</title>
+    <link rel="stylesheet" href="tailwind.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+    <div class="flex">
+        <!-- Client Sidebar -->
+        <div class="w-64 bg-gray-800 h-screen fixed left-0 top-0">
+            <div class="p-4 border-b border-gray-700">
+                <h2 class="text-xl font-bold">Cliente - BarberPro</h2>
+            </div>
+            <nav class="p-4 space-y-2">
+                <a href="#" onclick="showClientSection('booking')" class="block px-4 py-2 bg-blue-600 rounded-md">Agendar Serviço</a>
+                <a href="#" onclick="showClientSection('appointments')" class="block px-4 py-2 hover:bg-gray-700 rounded-md">Meus Agendamentos</a>
+                <a href="#" onclick="showClientSection('profile')" class="block px-4 py-2 hover:bg-gray-700 rounded-md">Meu Perfil</a>
+                <a href="#" onclick="logout()" class="block px-4 py-2 hover:bg-gray-700 rounded-md text-red-400">Sair</a>
+            </nav>
+        </div>
+
+        <!-- Client Main Content -->
+        <div class="flex-1 ml-64 p-8">
+            <!-- Booking Section -->
+            <div id="client-section-booking" class="fade-in">
+                <h1 class="text-3xl font-bold mb-8">Agendar Serviço</h1>
+                <div class="space-y-6">
+                    <!-- Step 1: Choose Service -->
+                    <div id="step-service" class="glass-effect p-6 rounded-lg">
+                        <h2 class="text-xl font-bold mb-4">1. Escolha o Serviço</h2>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="service-card bg-gray-700 p-4 rounded-lg cursor-pointer hover-scale" onclick="selectService('corte', 'Corte de Cabelo', 30, 35)">
+                                <i class="fas fa-cut text-2xl text-amber-500 mb-2"></i>
+                                <h3 class="font-semibold">Corte de Cabelo</h3>
+                                <p class="text-sm text-gray-400">30 min - R$ 35,00</p>
+                            </div>
+                            <!-- Outros serviços -->
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Choose Barber -->
+                    <div id="step-barber" class="glass-effect p-6 rounded-lg hidden">
+                        <h2 class="text-xl font-bold mb-4">2. Escolha o Profissional</h2>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="barber-card bg-gray-700 p-4 rounded-lg cursor-pointer hover-scale" onclick="selectBarber('joao', 'João Silva')">
+                                <div class="w-16 h-16 bg-amber-500 rounded-full flex items-center justify-center text-2xl font-bold mb-2">JS</div>
+                                <h3 class="font-semibold">João Silva</h3>
+                                <p class="text-sm text-gray-400">5 anos de experiência</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Choose Date and Time -->
+                    <div id="step-datetime" class="glass-effect p-6 rounded-lg hidden">
+                        <h2 class="text-xl font-bold mb-4">3. Escolha Data e Horário</h2>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h3 class="font-semibold mb-3">Data</h3>
+                                <div id="calendar-days" class="grid grid-cols-7 gap-1"></div>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold mb-3">Horários Disponíveis</h3>
+                                <div id="time-slots" class="grid grid-cols-3 gap-2"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Confirmation -->
+                    <div id="step-confirm" class="glass-effect p-6 rounded-lg hidden">
+                        <h2 class="text-xl font-bold mb-4">4. Confirmar Agendamento</h2>
+                        <div class="bg-gray-700 p-4 rounded-lg mb-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div><p class="text-sm text-gray-400">Serviço</p><p class="font-semibold" id="confirm-service">-</p></div>
+                                <div><p class="text-sm text-gray-400">Profissional</p><p class="font-semibold" id="confirm-barber">-</p></div>
+                                <div><p class="text-sm text-gray-400">Data</p><p class="font-semibold" id="confirm-date">-</p></div>
+                                <div><p class="text-sm text-gray-400">Horário</p><p class="font-semibold" id="confirm-time">-</p></div>
+                            </div>
+                            <div class="border-t border-gray-600 mt-4 pt-4">
+                                <div class="flex justify-between"><span class="text-lg font-semibold">Total:</span><span class="text-xl font-bold text-amber-500" id="confirm-price">R$ 0,00</span></div>
+                            </div>
+                        </div>
+                        <button onclick="confirmBooking()" class="w-full bg-amber-600 hover:bg-amber-700 py-3 rounded-md transition font-semibold">Confirmar Agendamento</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Appointments Section -->
+            <div id="client-section-appointments" class="hidden fade-in">
+                <h1 class="text-3xl font-bold mb-8">Meus Agendamentos</h1>
+                <div class="mb-6">
+                    <select id="appointment-filter" class="bg-gray-700 p-2 rounded-md" onchange="filterAppointments()">
+                        <option value="all">Todos</option>
+                        <option value="pending">Pendente</option>
+                        <option value="confirmed">Confirmado</option>
+                        <option value="completed">Concluído</option>
+                        <option value="cancelled">Cancelado</option>
+                    </select>
+                </div>
+                <div id="client-appointments-list" class="space-y-4"></div>
+            </div>
+
+            <!-- Profile Section -->
+            <div id="client-section-profile" class="hidden fade-in">
+                <h1 class="text-3xl font-bold mb-8">Meu Perfil</h1>
+                <div class="glass-effect p-6 rounded-lg">
+                    <div class="space-y-4">
+                        <div><label class="block text-sm font-medium mb-2">Nome</label><input type="text" id="profile-name" class="w-full p-3 bg-gray-700 rounded-md"></div>
+                        <div><label class="block text-sm font-medium mb-2">Email</label><input type="email" id="profile-email" class="w-full p-3 bg-gray-700 rounded-md"></div>
+                        <div><label class="block text-sm font-medium mb-2">Telefone</label><input type="tel" id="profile-phone" class="w-full p-3 bg-gray-700 rounded-md"></div>
+                        <button onclick="saveProfile()" class="bg-amber-600 hover:bg-amber-700 px-6 py-2 rounded-md transition">Salvar Alterações</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="notification-toast bg-gray-800 p-4 rounded-lg shadow-lg">
+        <p id="notification-message"></p>
+    </div>
+
+    <script src="js/client.js"></script>
+
+<!-- CoddersMFM: volta ao portfólio -->
+<a href="../../index.html#projetos" class="cmfm-badge" aria-label="Voltar ao portfólio CoddersMFM">&larr; Portfólio <b>CoddersMFM</b></a>
+<style>.cmfm-badge{position:fixed;left:14px;bottom:14px;z-index:2147483000;font:500 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8e8ee;background:rgba(12,12,16,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);padding:9px 13px;border-radius:999px;text-decoration:none;letter-spacing:.01em;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}.cmfm-badge b{color:#7CFFB2;font-weight:700}.cmfm-badge:hover{transform:translateY(-2px);background:rgba(12,12,16,.95)}@media print{.cmfm-badge{display:none}}</style>
+</body>
+</html>

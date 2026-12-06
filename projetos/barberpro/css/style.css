@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+.glass-effect {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.service-card {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.notification-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+}
+
+.notification-toast.show {
+    transform: translateX(0);
+}
+
+.time-slot {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    padding: 8px;
+    border: 1px solid #4b5563;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.time-slot:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.time-slot.selected {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    border-color: #f59e0b;
+    color: white;
+}
+
+.time-slot.occupied {
+    background: #374151;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.appointment-card {
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.appointment-card.pending { border-left-color: #f59e0b; }
+.appointment-card.confirmed { border-left-color: #10b981; }
+.appointment-card.completed { border-left-color: #6366f1; }
+.appointment-card.cancelled { border-left-color: #ef4444; }
+/* Adicione ou modifique estas partes */
+.fade-in {
+    animation: fadeIn 0.5s ease-in forwards; /* 'forwards' mantém o estado final */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilo do menu lateral para evitar estados travados */
+.w-64 nav a {
+    transition: all 0.3s ease;
+    color: #9ca3af;
+    text-decoration: none;
+}
+
+.w-64 nav a:hover,
+.w-64 nav a.active {
+    background-color: #4b5563;
+    color: #ffffff;
+}
+
+/* Remova ou ajuste estilos que possam estar causando a barra verde fixa */
+.notification-toast,
+.appointment-card {
+    position: relative; /* Garante que elementos filhos não fiquem fora de contexto */
+    z-index: 10; /* Ajuste conforme necessário */
+}
+
+/* Se a barra verde for um elemento de progresso, adicione um estilo controlado */
+.progress-bar {
+    height: 8px;
+    background-color: #10b981; /* Verde padrão */
+    transition: width 0.3s ease;
+    width: 0; /* Inicialmente oculto */
+}
+
+/* Se for um erro, remova ou comente esta parte para testar */
+.progress-bar.show {
+    width: 100%; /* Expande com animação */
+}

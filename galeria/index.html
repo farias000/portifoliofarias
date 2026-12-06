@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeria CoddersMFM · Todos os sites que já fizemos</title>
+<meta name="description" content="A galeria de sites da CoddersMFM: barbearias, restaurantes, imobiliárias, estúdios, lojas e projetos autorais. Abra cada um e navegue como um visitante.">
+<meta property="og:title" content="Galeria de sites CoddersMFM">
+<meta property="og:description" content="Todos os sites que a CoddersMFM já colocou no ar, em uma galeria só.">
+<meta property="og:image" content="../assets/shots/village-burguer-d.webp">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#ECECE8">
+<link rel="icon" href="../assets/img/logo-mfm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--parede:#ECECE8;--branco:#FFFFFF;--preto:#111111;--azul:#2353FF;--suave:#6A6A6E;--linha:#D9D9D4;--f:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.5 var(--f);color:var(--preto);background:var(--parede);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+.wrap{width:min(1320px,100% - 48px);margin-inline:auto}
+
+header{padding:28px 0 0}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:19px}
+.marca img{width:34px;height:34px;border-radius:8px}
+.voltar{font-size:15px;color:var(--suave);text-decoration:none}
+.voltar:hover{color:var(--preto)}
+.titulo{display:grid;grid-template-columns:1fr auto;align-items:end;gap:32px;padding:72px 0 40px;border-bottom:1px solid var(--linha)}
+h1{font-weight:600;font-size:clamp(56px,10vw,150px);line-height:.9;letter-spacing:-.05em}
+.titulo p{max-width:34ch;color:var(--suave);font-size:18px}
+.titulo p b{color:var(--preto);font-weight:600}
+
+.filtros{display:flex;flex-wrap:wrap;gap:8px;padding:24px 0 8px;position:sticky;top:0;z-index:5;background:var(--parede)}
+.filtros button{background:transparent;border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:15px}
+.filtros button[aria-pressed="true"]{background:var(--preto);color:#fff;border-color:var(--preto)}
+.filtros button span{opacity:.55;margin-left:4px}
+
+.parede{display:grid;grid-template-columns:repeat(12,1fr);gap:56px 40px;padding:48px 0 120px}
+.obra{grid-column:span 4;display:flex;flex-direction:column}
+.obra.g{grid-column:span 8}
+.obra.m{grid-column:span 6}
+.moldura{position:relative;display:block;width:100%;background:var(--branco);padding:14px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 22px 40px -24px rgba(17,17,17,.35);border:0;text-align:left;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.moldura:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(0,0,0,.04),0 34px 50px -26px rgba(17,17,17,.45)}
+.tela{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e2e2de}
+.tela img{width:100%;height:100%;object-fit:cover;object-position:top}
+.tela iframe{position:absolute;top:0;left:0;width:1440px;height:900px;border:0;transform-origin:0 0;pointer-events:none;background:transparent}
+.tela .cartaz{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:var(--preto);color:#fff}
+.cartaz b{font-size:clamp(20px,2.4vw,30px);font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.cartaz small{color:#9ea6ff;font-size:14px;margin-top:6px}
+.placa{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:16px 4px 0;font-size:15px}
+.placa .n{font-weight:500;color:var(--suave);font-variant-numeric:tabular-nums;grid-row:span 3}
+.placa h2{font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.placa .meta{color:var(--suave)}
+.placa .tipo{font-size:13px;color:var(--azul)}
+.placa .tipo.ar{color:#1b7f3b}
+.placa .tipo.sis{color:var(--suave)}
+.moldura.fechada{box-shadow:none;background:transparent;padding:0;border:1px dashed #b9b9b3}
+.moldura.fechada:hover{transform:none}
+.cartaz.sis{background:repeating-linear-gradient(135deg,#f6f6f3 0 14px,#efefeb 14px 28px);color:var(--preto)}
+.cartaz.sis small{color:var(--suave)}
+
+/* sala de visita */
+.sala{position:fixed;inset:0;z-index:50;background:var(--parede);display:none;flex-direction:column}
+.sala.on{display:flex}
+.sala-topo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;border-bottom:1px solid var(--linha);background:var(--parede)}
+.sala-topo .quem{min-width:0}
+.sala-topo b{display:block;font-size:18px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sala-topo small{color:var(--suave);font-size:14px}
+.ctrl{display:flex;gap:8px;align-items:center;flex:none}
+.ctrl button,.ctrl a{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:8px 14px;font-size:14px;text-decoration:none;white-space:nowrap}
+.ctrl button[aria-pressed="true"]{background:var(--preto);color:#fff;border-color:var(--preto)}
+.ctrl .fechar{font-size:20px;line-height:1;padding:6px 13px}
+.palco{flex:1;display:grid;place-items:center;padding:24px;min-height:0;position:relative}
+.vista{width:100%;height:100%;background:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.4);transition:width .35s cubic-bezier(.2,.8,.2,1)}
+.vista.celular{width:390px;max-height:844px;border-radius:36px;border:10px solid var(--preto);overflow:hidden}
+.vista iframe{width:100%;height:100%;border:0;display:block;background:#fff}
+.seta{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid var(--linha);background:#fff;font-size:20px;z-index:2}
+.seta.ant{left:20px}.seta.prox{right:20px}
+.dica{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:13px;color:var(--suave)}
+
+footer{border-top:1px solid var(--linha);padding:28px 0 40px;font-size:15px;color:var(--suave)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--preto)}
+
+@media (max-width:1000px){.obra,.obra.g,.obra.m{grid-column:span 6}.parede{gap:44px 28px}}
+@media (max-width:640px){
+  .titulo{grid-template-columns:1fr;padding:48px 0 28px}
+  .obra,.obra.g,.obra.m{grid-column:1/-1}
+  .sala-topo{flex-wrap:wrap}
+  .ctrl .disp{display:none}
+  .seta{top:auto;bottom:14px;transform:none}
+  .palco{padding:12px 12px 72px}
+  .vista.celular{width:100%;border:0;border-radius:0;max-height:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="barra">
+      <a class="marca" href="../index.html"><img src="../assets/img/logo-mfm.png" alt="">coddersmfm</a>
+      <a class="voltar" href="../index.html">Voltar ao portfólio</a>
+    </div>
+    <div class="titulo">
+      <h1>Galeria</h1>
+      <p>Tudo o que a CoddersMFM já construiu: <b id="total">32 projetos</b> em <b id="segs">8 segmentos</b>. Clique em qualquer um para navegar por dentro, no computador ou no celular.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por segmento"></div>
+  <div class="parede" id="parede"></div>
+</main>
+
+<footer><div class="wrap"><span>© <span id="ano"></span> CoddersMFM · Sites, apps e automações sob medida</span><span><a href="../index.html#contato">Quero um site assim</a></span></div></footer>
+
+<div class="sala" id="sala" role="dialog" aria-modal="true" aria-labelledby="salaNome">
+  <div class="sala-topo">
+    <div class="quem"><b id="salaNome"></b><small id="salaMeta"></small></div>
+    <div class="ctrl">
+      <button type="button" class="disp" data-v="pc" aria-pressed="true">Computador</button>
+      <button type="button" class="disp" data-v="cel" aria-pressed="false">Celular</button>
+      <a id="salaAbrir" href="#" target="_blank" rel="noopener">Abrir em nova aba</a>
+      <button type="button" class="fechar" id="fechar" aria-label="Fechar">×</button>
+    </div>
+  </div>
+  <div class="palco">
+    <button type="button" class="seta ant" id="ant" aria-label="Site anterior">←</button>
+    <div class="vista" id="vista"><iframe id="quadro" title="Site em exibição" loading="lazy"></iframe></div>
+    <button type="button" class="seta prox" id="prox" aria-label="Próximo site">→</button>
+    <p class="dica">Use as setas do teclado para passar de um site para o outro.</p>
+  </div>
+</div>
+
+<script src="../assets/projetos.js"></script>
+<script>
+// Sites que estão no ar na Hostinger e ainda não foram trazidos para o repositório
+const NO_AR = [
+  { nome:'FK Barbershop', seg:'Barbearia', local:'Sorocaba, SP', ar:'https://mediumslateblue-goshawk-363402.hostingersite.com' },
+  { nome:'Nerivaldo Farias Negócios Imobiliários', seg:'Imobiliário', local:'Sorocaba e região, SP', ar:'https://americaprime.com.br' },
+  { nome:'Águas de Santa Bárbara · Casas para temporada', seg:'Imobiliário', local:'Águas de Santa Bárbara, SP', ar:'https://desacelereavida.com' },
+  { nome:'Val Santos · Edição de Natal', seg:'Imobiliário', local:'Santa Bárbara Resort Residence', ar:'https://valjsantos.com' },
+  { nome:'Mordida Doce', seg:'Gastronomia', local:'Brownies artesanais', ar:'https://browniedogustavo.coddersmfm.com.br' },
+  { nome:'Farias Truco', seg:'Projeto autoral', local:'Jogo de truco online', ar:'https://trucofarias.coddersmfm.com.br' }
+];
+// Sites da pasta de trabalho, publicados como estavam (só otimizados)
+const ORIGINAIS = [
+  { slug:'equipe-mavericks', nome:'Equipe Mavericks', seg:'Imobiliário', local:'Santa Bárbara Resort Residence' },
+  { slug:'barberpro', nome:'BarberPro · Imports Barber Shop', seg:'Barbearia', local:'Agenda e gestão para barbearias' },
+  { slug:'fellipe-farias', nome:'Fellipe Farias · Portfólio pessoal', seg:'Projeto autoral', local:'Desenvolvedor full stack' }
+];
+// Sistemas internos: aparecem na parede, mas não abrem (têm login e dados de clientes)
+const SISTEMAS = [
+  { nome:'Codders CRM', seg:'Sistema interno', local:'Funil de vendas e clientes' },
+  { nome:'Codders Radar', seg:'Sistema interno', local:'Monitoramento de leads' },
+  { nome:'Vitta Radar', seg:'Sistema interno', local:'Painel para imobiliárias' },
+  { nome:'Robô de Leads USA', seg:'Sistema interno', local:'Captação de empresas no Google Maps' },
+  { nome:'Painel Dom Bigode', seg:'Sistema interno', local:'Gestão da fila da barbearia' },
+  { nome:'Painel Nerivaldo Imóveis', seg:'Sistema interno', local:'Cadastro de imóveis' },
+  { nome:'Casas para temporada · admin', seg:'Sistema interno', local:'Cadastro das casas do resort' },
+  { nome:'TOMAN Livro-caixa', seg:'Sistema interno', local:'Controle financeiro' },
+  { nome:'OpenJarvis', seg:'Sistema interno', local:'Assistente de voz da CoddersMFM' }
+];
+const OBRAS = [
+  ...window.PROJETOS.map(p => ({ ...p, url:'../projetos/' + p.slug + '/', capa:'../assets/shots/' + p.slug + '-d.webp', tipo:'Repaginado em 2026' })),
+  ...ORIGINAIS.map(p => ({ ...p, url:'../projetos/' + p.slug + '/', capa:'../assets/shots/' + p.slug + '-d.webp', tipo:'Versão original' })),
+  ...NO_AR.map(p => ({ ...p, url:p.ar, capa:null, tipo:'No ar' })),
+  ...SISTEMAS.map(p => ({ ...p, url:null, capa:null, tipo:'Com login · fora do ar público' }))
+];
+// tamanhos na parede: algumas obras ganham destaque
+const TAM = { 'village-burguer':'g', 'theodoro-pratas':'m', 'santa-barbara-resort':'m', 'forma3d-studio':'g', 'matilha-tattoo':'m', 'lumera-evolux':'m' };
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const segs = [...new Set(OBRAS.map(o => o.seg))];
+$('#total').textContent = OBRAS.length + ' projetos';
+$('#segs').textContent = segs.length + ' segmentos';
+$('#ano').textContent = new Date().getFullYear();
+
+const filtros = $('#filtros');
+filtros.innerHTML = `<button type="button" aria-pressed="true" data-s="">Todos<span>${OBRAS.length}</span></button>` +
+  segs.map(s => `<button type="button" aria-pressed="false" data-s="${esc(s)}">${esc(s)}<span>${OBRAS.filter(o=>o.seg===s).length}</span></button>`).join('');
+
+let visiveis = [];
+const parede = $('#parede');
+function pendura(seg){
+  visiveis = OBRAS.map((o,i)=>({...o,n:i+1})).filter(o => !seg || o.seg === seg);
+  parede.innerHTML = visiveis.map((o,i) => `
+    <figure class="obra ${seg ? '' : (TAM[o.slug]||'')}">
+      ${o.url ? `<button type="button" class="moldura" data-i="${i}" aria-label="Visitar o site ${esc(o.nome)}">
+        <div class="tela">${o.capa ? `<img src="${o.capa}" alt="" loading="lazy">` : `<span class="cartaz"><b>${esc(o.nome)}</b><small>${esc(o.ar.replace("https://",""))}</small></span><iframe data-src="${o.url}" title="Prévia ao vivo de ${esc(o.nome)}" tabindex="-1" aria-hidden="true" sandbox="allow-scripts allow-same-origin"></iframe>`}</div>
+      </button>` : `<div class="moldura fechada"><div class="tela"><span class="cartaz sis"><b>${esc(o.nome)}</b><small>Acesso só com login</small></span></div></div>`}
+      <figcaption class="placa">
+        <span class="n">Nº ${String(o.n).padStart(2,'0')}</span>
+        <h2>${esc(o.nome)}</h2>
+        <span class="meta">${esc(o.seg)} · ${esc(o.local)}</span>
+        <span class="tipo ${o.capa ? '' : (o.url ? 'ar' : 'sis')}">${o.tipo}</span>
+      </figcaption>
+    </figure>`).join('');
+  ajustaPrevias();
+  parede.querySelectorAll('iframe[data-src]').forEach(f => obs.observe(f));
+}
+// prévias ao vivo: carregam só quando aparecem na tela
+const obs = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const f = e.target; f.src = f.dataset.src; obs.unobserve(f);
+}), { rootMargin:'200px' });
+function ajustaPrevias(){
+  parede.querySelectorAll('.tela iframe').forEach(f => { f.style.transform = `scale(${f.parentElement.clientWidth / 1440})`; });
+}
+addEventListener('resize', ajustaPrevias);
+
+filtros.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  filtros.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  pendura(b.dataset.s);
+});
+
+// sala de visita
+const sala = $('#sala'), quadro = $('#quadro'), vista = $('#vista');
+let atual = 0, origem = null;
+function visita(i, passo){
+  atual = (i + visiveis.length) % visiveis.length;
+  if (!visiveis[atual].url) return visita(atual + (passo || 1), passo || 1);
+  const o = visiveis[atual];
+  quadro.src = o.url;
+  $('#salaNome').textContent = `Nº ${String(o.n).padStart(2,'0')} · ${o.nome}`;
+  $('#salaMeta').textContent = `${o.seg} · ${o.local} · ${o.tipo}`;
+  $('#salaAbrir').href = o.url;
+}
+parede.addEventListener('click', e => {
+  const m = e.target.closest('.moldura'); if (!m) return;
+  origem = m; visita(+m.dataset.i);
+  sala.classList.add('on'); document.body.style.overflow = 'hidden'; $('#fechar').focus();
+});
+function fecha(){ sala.classList.remove('on'); quadro.src = 'about:blank'; document.body.style.overflow = ''; if (origem) origem.focus(); }
+$('#fechar').onclick = fecha;
+$('#ant').onclick = () => visita(atual - 1, -1);
+$('#prox').onclick = () => visita(atual + 1);
+document.addEventListener('keydown', e => {
+  if (!sala.classList.contains('on')) return;
+  if (e.key === 'Escape') fecha();
+  if (e.key === 'ArrowRight') visita(atual + 1);
+  if (e.key === 'ArrowLeft') visita(atual - 1, -1);
+});
+sala.querySelectorAll('.disp').forEach(b => b.onclick = () => {
+  sala.querySelectorAll('.disp').forEach(x => x.setAttribute('aria-pressed', x === b));
+  vista.classList.toggle('celular', b.dataset.v === 'cel');
+});
+
+pendura('');
+</script>
+</body>
+</html>
